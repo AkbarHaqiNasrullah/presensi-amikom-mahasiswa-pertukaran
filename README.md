@@ -25,7 +25,7 @@ Terdiri dari **dua web yang terpisah**, memakai satu database SQLite:
 |---|---|---|---|
 | ![Dashboard](docs/screenshots/03-beranda-admin.jpg) | ![Jadwal](docs/screenshots/14-jadwal-tp.jpg) | ![Edit jadwal](docs/screenshots/09-edit-jadwal.jpg) | ![Absen](docs/screenshots/12-absen-mobile.jpg) |
 
-Halaman "Akses ditolak" (Dosen membuka alamat Admin): `docs/screenshots/11-akses-ditolak.jpg`.
+Halaman "Akses ditolak" (Dosen membuka alamat Admin): (docs/screenshots/11-akses-ditolak.jpg)
 
 ## Catatan penting: GitHub tidak bisa menjalankan proyek ini
 
