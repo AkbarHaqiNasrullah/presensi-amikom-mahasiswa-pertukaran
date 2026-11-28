@@ -1,0 +1,855 @@
+{
+ "_petunjuk": "Edit file ini untuk mengubah data awal (fakultas, prodi, dosen, mahasiswa, mata kuliah, ruang, jam). Jadwal dan kelas kuliah nyata (Semester Ganjil 2023/2024) ada di file terpisah: data/jadwal_ganjil_2023_2024.json. Bagian 'kelas' dan 'jadwal' di file ini sengaja kosong, tetapi tetap dibaca jika Anda ingin menambah contoh sendiri (format sama dengan file jadwal). Setelah file diubah, jalankan: python init_db.py --reset  (data lama di database akan diganti). Mahasiswa otomatis dimasukkan ke kelas dengan prodi & semester yang sama. Data lain bisa ditambah lewat Dashboard Admin tanpa mengedit file.",
+ "akun_contoh": {
+  "admin": {
+   "username": "admin",
+   "nama": "Administrator",
+   "password": "admin123"
+  },
+  "dosen": {
+   "username": "dosen",
+   "nama": "Dosen Contoh",
+   "password": "dosen123",
+   "prodi": "56202"
+  }
+ },
+ "password_awal_dosen": "dosen123",
+ "fakultas": [
+  {
+   "kode": "ILKOM",
+   "nama": "Ilmu Komputer"
+  },
+  {
+   "kode": "EKSOS",
+   "nama": "Ekonomi dan Sosial"
+  },
+  {
+   "kode": "SAINTEK",
+   "nama": "Sains dan Teknologi"
+  }
+ ],
+ "prodi": [
+  {
+   "kode": "23201",
+   "nama": "Arsitektur",
+   "singkatan": "ARS",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "SAINTEK"
+  },
+  {
+   "kode": "35201",
+   "nama": "Perencanaan Wilayah dan Kota",
+   "singkatan": "PWK",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "SAINTEK"
+  },
+  {
+   "kode": "51201",
+   "nama": "Geografi",
+   "singkatan": "GEO",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "SAINTEK"
+  },
+  {
+   "kode": "55201",
+   "nama": "Informatika",
+   "singkatan": "IF",
+   "jenjang": "S1",
+   "akreditasi": "Baik Sekali",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "55401",
+   "nama": "Teknik Informatika",
+   "singkatan": "TI",
+   "jenjang": "D3",
+   "akreditasi": "Baik",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "56202",
+   "nama": "Teknik Komputer",
+   "singkatan": "TK",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "57201",
+   "nama": "Sistem Informasi",
+   "singkatan": "SI",
+   "jenjang": "S1",
+   "akreditasi": "Unggul",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "57401",
+   "nama": "Manajemen Informatika",
+   "singkatan": "MI",
+   "jenjang": "D3",
+   "akreditasi": "Baik",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "59201",
+   "nama": "Teknologi Informasi",
+   "singkatan": "TIN",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "ILKOM"
+  },
+  {
+   "kode": "62201",
+   "nama": "Akuntansi",
+   "singkatan": "AK",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "EKSOS"
+  },
+  {
+   "kode": "64201",
+   "nama": "Hubungan Internasional",
+   "singkatan": "HI",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "EKSOS"
+  },
+  {
+   "kode": "65201",
+   "nama": "Ilmu Pemerintahan",
+   "singkatan": "IP",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "EKSOS"
+  },
+  {
+   "kode": "70201",
+   "nama": "Ilmu Komunikasi",
+   "singkatan": "IKOM",
+   "jenjang": "S1",
+   "akreditasi": "B",
+   "fakultas": "EKSOS"
+  },
+  {
+   "kode": "87220",
+   "nama": "Ekonomi",
+   "singkatan": "EKO",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "EKSOS"
+  },
+  {
+   "kode": "94202",
+   "nama": "Kewirausahaan",
+   "singkatan": "KWU",
+   "jenjang": "S1",
+   "akreditasi": "Baik",
+   "fakultas": "EKSOS"
+  }
+ ],
+ "dosen": [
+  {
+   "username": "emigawaty",
+   "nama": "Emigawaty",
+   "prodi": "55201"
+  },
+  {
+   "username": "banu.santoso",
+   "nama": "Banu Santoso",
+   "prodi": "56202"
+  },
+  {
+   "username": "hartatik",
+   "nama": "Hartatik",
+   "prodi": "55201"
+  },
+  {
+   "username": "muhammad.koprawi",
+   "nama": "Muhammad Koprawi",
+   "prodi": "56202"
+  },
+  {
+   "username": "widhiarti",
+   "nama": "Widhiarti",
+   "prodi": "55201"
+  },
+  {
+   "username": "joko.dwi.santoso",
+   "nama": "Joko Dwi Santoso",
+   "prodi": "56202"
+  },
+  {
+   "username": "sudarmawan",
+   "nama": "Sudarmawan",
+   "prodi": "55201"
+  },
+  {
+   "username": "melwin.syafrizal",
+   "nama": "Melwin Syafrizal",
+   "prodi": "56202"
+  },
+  {
+   "username": "mujiyanto",
+   "nama": "Mujiyanto",
+   "prodi": "55201"
+  },
+  {
+   "username": "rumini",
+   "nama": "Rumini",
+   "prodi": "55201"
+  },
+  {
+   "username": "eko.pramono",
+   "nama": "Eko Pramono",
+   "prodi": "56202"
+  },
+  {
+   "username": "dony.ariyus",
+   "nama": "Dony Ariyus",
+   "prodi": "56202"
+  },
+  {
+   "username": "senie.destya",
+   "nama": "Senie Destya",
+   "prodi": "56202"
+  },
+  {
+   "username": "kamarudin",
+   "nama": "Kamarudin",
+   "prodi": "55201"
+  },
+  {
+   "username": "rina.pramitasari",
+   "nama": "Rina Pramitasari",
+   "prodi": "56202"
+  },
+  {
+   "username": "jeki.kuswanto",
+   "nama": "Jeki Kuswanto",
+   "prodi": "56202"
+  },
+  {
+   "username": "kusnawi",
+   "nama": "Kusnawi",
+   "prodi": "55201"
+  },
+  {
+   "username": "subektiningsih",
+   "nama": "Subektiningsih",
+   "prodi": "55201"
+  },
+  {
+   "username": "krisna.widatama",
+   "nama": "Krisna Widatama",
+   "prodi": "56202"
+  },
+  {
+   "username": "dosen.ekonomi",
+   "nama": "Dosen Contoh Ekonomi (fiktif)",
+   "prodi": "87220"
+  }
+ ],
+ "mahasiswa": [
+  {
+   "nim": "0001",
+   "nama": "Danu Hadi Wicaksono",
+   "semester": 5,
+   "prodi": "64201"
+  },
+  {
+   "nim": "0002",
+   "nama": "Muthiah Az Zahrah",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0003",
+   "nama": "Muhammad Riko Kuswoyo",
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0004",
+   "nama": "Ariati",
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0005",
+   "nama": "Satrya",
+   "semester": 5,
+   "prodi": "64201"
+  },
+  {
+   "nim": "0006",
+   "nama": "Ardi Maulana",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0007",
+   "nama": "Agil Thoriq Yolanda Nasution",
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0008",
+   "nama": "Kindiawati",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0009",
+   "nama": "Rahmatutsani",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0010",
+   "nama": "Alda Apriliana",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0011",
+   "nama": "Putri Cheria Adhany",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0012",
+   "nama": "Muhammad Bagus Septiawan",
+   "semester": 5,
+   "prodi": "62201"
+  },
+  {
+   "nim": "0013",
+   "nama": "Misnun",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0014",
+   "nama": "Latifah Ayu Safitri",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0015",
+   "nama": "Niki Aulia Sandi",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0016",
+   "nama": "Anita Cici Lestari",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0017",
+   "nama": "Vrisco Anugrah Kum",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0018",
+   "nama": "Nurul Aditya Pratiwi",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0019",
+   "nama": "Ayu Enjelina",
+   "semester": 7,
+   "prodi": "35201"
+  },
+  {
+   "nim": "0020",
+   "nama": "Mohammad Farhan Palilati",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0021",
+   "nama": "Fauziah Zahra Ramadhani",
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "nim": "0022",
+   "nama": "Nurul Ariza",
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0023",
+   "nama": "Ridho Dwijaya Zamri",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0024",
+   "nama": "Siti Marwa",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0025",
+   "nama": "Rahmad Akbar",
+   "semester": 7,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0026",
+   "nama": "Aisyah Wardah Firdiyyah",
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "nim": "0027",
+   "nama": "Rauza Adheilla",
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "nim": "0028",
+   "nama": "Adinda Dwi Septiani Wijaya",
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0029",
+   "nama": "Akbar Haqi Nasrullah",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0030",
+   "nama": "Mahfirotun Khasanah",
+   "semester": 5,
+   "prodi": "87220"
+  },
+  {
+   "nim": "0031",
+   "nama": "Rendy Pratama Dayu Agustian",
+   "semester": 5,
+   "prodi": "62201"
+  },
+  {
+   "nim": "0032",
+   "nama": "Ilun Nambo",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0033",
+   "nama": "Amin Nusi",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0034",
+   "nama": "Moh.wahyu A.saini",
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "nim": "0035",
+   "nama": "Edo",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0036",
+   "nama": "Cassey Timonthy A Lalamentik",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0037",
+   "nama": "Augrella Angelica Alouw",
+   "semester": 5,
+   "prodi": "70201"
+  },
+  {
+   "nim": "0038",
+   "nama": "Siti Fadhilla",
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "nim": "0039",
+   "nama": "Siti Ainur Rokhima",
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "nim": "0040",
+   "nama": "I Putu Andreana",
+   "semester": 5,
+   "prodi": "56202"
+  }
+ ],
+ "matakuliah": [
+  {
+   "kode": "TK001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "semester": 1,
+   "prodi": null
+  },
+  {
+   "kode": "TK002",
+   "nama": "Pendidikan Agama",
+   "sks": 2,
+   "semester": 3,
+   "prodi": null
+  },
+  {
+   "kode": "TK005",
+   "nama": "Fotografi",
+   "sks": 2,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK007",
+   "nama": "Instalasi Hardware",
+   "sks": 2,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK013",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "semester": 3,
+   "prodi": null
+  },
+  {
+   "kode": "TK014",
+   "nama": "Bahasa Inggris 2",
+   "sks": 2,
+   "semester": 3,
+   "prodi": null
+  },
+  {
+   "kode": "TK017",
+   "nama": "Pemrograman Python",
+   "sks": 4,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK021",
+   "nama": "Jaringan Komputer 2",
+   "sks": 4,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK033",
+   "nama": "Penilaian Kerentenan Sistem",
+   "sks": 2,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK034",
+   "nama": "Sistem Pertahanan Jaringan",
+   "sks": 4,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK037",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "semester": 5,
+   "prodi": null
+  },
+  {
+   "kode": "TK038",
+   "nama": "Bahasa Indonesia Dan Penulisan Ilmiah",
+   "sks": 2,
+   "semester": 5,
+   "prodi": null
+  },
+  {
+   "kode": "TK081",
+   "nama": "Logika Informatika",
+   "sks": 2,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK137",
+   "nama": "Kalkulus",
+   "sks": 2,
+   "semester": 1,
+   "prodi": "56202"
+  }
+ ],
+ "ruang": [
+  {
+   "kode": "04.02.01",
+   "keterangan": "Gedung 4, lantai 2"
+  },
+  {
+   "kode": "04.02.02",
+   "keterangan": "Gedung 4, lantai 2"
+  },
+  {
+   "kode": "04.02.03",
+   "keterangan": "Gedung 4, lantai 2"
+  },
+  {
+   "kode": "04.03.01",
+   "keterangan": "Gedung 4, lantai 3"
+  },
+  {
+   "kode": "04.03.02",
+   "keterangan": "Gedung 4, lantai 3"
+  },
+  {
+   "kode": "04.03.03",
+   "keterangan": "Gedung 4, lantai 3"
+  },
+  {
+   "kode": "04.04.01",
+   "keterangan": "Gedung 4, lantai 4"
+  },
+  {
+   "kode": "04.04.02",
+   "keterangan": "Gedung 4, lantai 4"
+  },
+  {
+   "kode": "04.04.03",
+   "keterangan": "Gedung 4, lantai 4"
+  },
+  {
+   "kode": "05.02.01",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.02",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.03",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.04",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.05",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.06",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.02.07",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.03.01",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.02",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.03",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.04",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.05",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.06",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.03.07",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.04.01",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.02",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.03",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.04",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.05",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.06",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "05.04.07",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "06.02.01",
+   "keterangan": "Gedung 6, lantai 2"
+  },
+  {
+   "kode": "06.02.02",
+   "keterangan": "Gedung 6, lantai 2"
+  },
+  {
+   "kode": "06.02.03",
+   "keterangan": "Gedung 6, lantai 2"
+  },
+  {
+   "kode": "06.02.04",
+   "keterangan": "Gedung 6, lantai 2"
+  },
+  {
+   "kode": "06.02.05",
+   "keterangan": "Gedung 6, lantai 2"
+  },
+  {
+   "kode": "06.03.01",
+   "keterangan": "Gedung 6, lantai 3"
+  },
+  {
+   "kode": "06.03.02",
+   "keterangan": "Gedung 6, lantai 3"
+  },
+  {
+   "kode": "06.03.03",
+   "keterangan": "Gedung 6, lantai 3"
+  },
+  {
+   "kode": "06.03.04",
+   "keterangan": "Gedung 6, lantai 3"
+  },
+  {
+   "kode": "06.03.05",
+   "keterangan": "Gedung 6, lantai 3"
+  },
+  {
+   "kode": "07.01.01",
+   "keterangan": "Gedung 7, lantai 1"
+  },
+  {
+   "kode": "07.01.02",
+   "keterangan": "Gedung 7, lantai 1"
+  },
+  {
+   "kode": "07.01.03",
+   "keterangan": "Gedung 7, lantai 1"
+  },
+  {
+   "kode": "07.02.01",
+   "keterangan": "Gedung 7, lantai 2"
+  },
+  {
+   "kode": "07.02.02",
+   "keterangan": "Gedung 7, lantai 2"
+  },
+  {
+   "kode": "07.02.03",
+   "keterangan": "Gedung 7, lantai 2"
+  },
+  {
+   "kode": "07.03.01",
+   "keterangan": "Gedung 7, lantai 3"
+  },
+  {
+   "kode": "07.03.02",
+   "keterangan": "Gedung 7, lantai 3"
+  },
+  {
+   "kode": "07.03.03",
+   "keterangan": "Gedung 7, lantai 3"
+  },
+  {
+   "kode": "07.04.01",
+   "keterangan": "Gedung 7, lantai 4"
+  },
+  {
+   "kode": "07.04.02",
+   "keterangan": "Gedung 7, lantai 4"
+  },
+  {
+   "kode": "07.04.03",
+   "keterangan": "Gedung 7, lantai 4"
+  },
+  {
+   "kode": "07.05.01",
+   "keterangan": "Gedung 7, lantai 5"
+  },
+  {
+   "kode": "07.05.02",
+   "keterangan": "Gedung 7, lantai 5"
+  },
+  {
+   "kode": "07.05.03",
+   "keterangan": "Gedung 7, lantai 5"
+  },
+  {
+   "kode": "07.06.01",
+   "keterangan": "Gedung 7, lantai 6"
+  },
+  {
+   "kode": "07.06.02",
+   "keterangan": "Gedung 7, lantai 6"
+  },
+  {
+   "kode": "07.06.03",
+   "keterangan": "Gedung 7, lantai 6"
+  }
+ ],
+ "jam_kuliah": [
+  {
+   "mulai": "07:00",
+   "selesai": "08:40"
+  },
+  {
+   "mulai": "08:50",
+   "selesai": "10:30"
+  },
+  {
+   "mulai": "10:40",
+   "selesai": "12:20"
+  },
+  {
+   "mulai": "13:20",
+   "selesai": "15:00"
+  },
+  {
+   "mulai": "15:30",
+   "selesai": "17:10"
+  }
+ ],
+ "kelas": [],
+ "jadwal": []
+}

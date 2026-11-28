@@ -1,0 +1,36 @@
+{% extends "dashboard/auth_base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Daftar Dosen{% endblock %}
+{% block kartu %}
+<div id="sukses" hidden class="sukses-box">
+  <div class="centang">{{ ikon('check') }}</div>
+  <h1>Pendaftaran Terkirim</h1>
+  <p class="mut">Akun Anda akan aktif setelah disetujui Admin. Silakan coba masuk kembali nanti.</p>
+  <a class="btn pri" href="{{ url_for('auth.login') }}">Ke halaman Masuk</a>
+</div>
+<form id="f-daftar" data-api="/api/daftar" data-sukses="selesai" data-tampil="#sukses" novalidate>
+  <h1>Daftar Akun Dosen</h1>
+  <p class="sub">Isi data berikut. Akun baru perlu disetujui Admin sebelum bisa dipakai.</p>
+  <div class="field"><label for="nidn">NIDN <span class="wajib">*</span></label>
+    <input class="in" id="nidn" name="nidn" inputmode="numeric" required pattern="\d{8,20}" data-pesan="NIDN harus berupa angka 8-20 digit." placeholder="Contoh: 1234567890"></div>
+  <div class="field"><label for="nama">Nama Lengkap <span class="wajib">*</span></label>
+    <input class="in" id="nama" name="nama" required minlength="3" maxlength="100" autocomplete="name"></div>
+  <div class="baris">
+    <div class="field"><label for="fakultas">Fakultas <span class="wajib">*</span></label>
+      <select class="in" id="fakultas" required><option value="">— Pilih fakultas —</option>{% for f in fakultas %}<option value="{{ f.id }}">{{ f.nama }}</option>{% endfor %}</select></div>
+    <div class="field"><label for="prodi_id">Program Studi <span class="wajib">*</span></label>
+      <select class="in" id="prodi_id" name="prodi_id" required disabled><option value="">Pilih fakultas dulu</option></select></div>
+  </div>
+  <div class="field"><label for="pw1">Kata Sandi <span class="wajib">*</span></label>
+    <div class="pw"><input class="in" id="pw1" name="password" type="password" required data-sandi data-kekuatan autocomplete="new-password"></div>
+    <span class="bantuan">Minimal 8 karakter, kombinasi huruf dan angka.</span></div>
+  <div class="field"><label for="pw2">Ulangi Kata Sandi <span class="wajib">*</span></label>
+    <div class="pw"><input class="in" id="pw2" name="konfirmasi" type="password" required data-sama="#pw1" autocomplete="new-password"></div></div>
+  <button class="btn pri blok" type="submit">Daftar</button>
+  <p class="alt">Sudah punya akun? <a href="{{ url_for('auth.login') }}">Masuk</a></p>
+</form>
+{% endblock %}
+{% block skrip %}
+<script type="application/json" id="prodi-data">{{ prodi | tojson }}</script>
+<script src="{{ url_for('static', filename='js/daftar.js') }}"></script>
+{% endblock %}

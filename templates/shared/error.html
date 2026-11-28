@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ judul }} | {{ NAMA_APP }}</title>
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head><body>
+{% from "shared/ikon.html" import ikon %}
+<main class="err-hal"><div class="err-card" role="alert">
+  {% if kode == 403 %}<div class="ikon-besar">{{ ikon("shield") }}</div>{% endif %}
+  <div class="err-kode">{{ kode }}</div>
+  <h1>{{ judul }}</h1>
+  <p class="mut">{{ pesan }}</p>
+  <div style="display:flex;gap:.6rem;justify-content:center;margin-top:1.4rem;flex-wrap:wrap">
+    {% if user %}<a class="btn pri" href="/">{{ ikon("home") }} Kembali ke Beranda</a>
+    {% else %}<a class="btn pri" href="/login">Masuk</a>{% endif %}
+  </div>
+</div></main></body></html>

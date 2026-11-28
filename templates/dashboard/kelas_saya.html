@@ -1,0 +1,22 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Mahasiswa di Kelas{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>Mahasiswa di Kelas</h2>
+  <p>{% if user.role == 'admin' %}Masukkan atau keluarkan mahasiswa dari kelas mana pun.{% else %}Masukkan atau keluarkan mahasiswa dari kelas yang Anda ampu (sebagai dosen utama atau pengganti).{% endif %}</p></div></div>
+{% if not kelas %}
+<div class="card kosong">{{ ikon('users') }}<p>Anda belum mengampu kelas. Tambahkan jadwal kuliah lebih dulu di menu <a href="/jadwal">Jadwal Kuliah</a>.</p></div>
+{% else %}
+<div class="card" style="margin-bottom:1rem"><div class="field" style="margin:0;max-width:420px"><label for="pilih-kelas">Pilih kelas</label>
+  <select class="in" id="pilih-kelas"><option value="">— Pilih kelas —</option>{% for k in kelas %}<option value="{{ k.id }}">{{ k.nama }} · {{ k.prodi }}</option>{% endfor %}</select></div></div>
+<div id="panel" hidden class="grid g2 anim" style="align-items:start">
+  <div class="card"><div class="card-h"><h3>Anggota <span id="nama-kelas" class="mut"></span></h3><span class="badge info"><span id="jml">0</span> mahasiswa</span></div>
+    <table class="tbl" id="t-anggota" data-tabel data-cari="Cari anggota kelas..." data-baris="8" data-kosong="Kelas ini belum punya mahasiswa.">
+      <thead><tr><th data-urut>NIM</th><th data-urut>Nama</th><th data-urut>Program Studi</th><th data-urut="angka">Smt</th><th></th></tr></thead><tbody></tbody></table></div>
+  <div class="card"><div class="card-h"><h3>Masukkan mahasiswa</h3></div>
+    <div class="cari" style="max-width:none;margin-bottom:.6rem">{{ ikon('search') }}<input class="in" id="cari-kandidat" type="search" placeholder="Cari nama atau NIM..." aria-label="Cari mahasiswa"></div>
+    <ul class="daftar-mini" id="hasil-kandidat"></ul></div>
+</div>
+{% endif %}
+{% endblock %}
+{% block skrip %}{% if kelas %}<script src="{{ url_for('static', filename='js/kelas.js') }}"></script>{% endif %}{% endblock %}

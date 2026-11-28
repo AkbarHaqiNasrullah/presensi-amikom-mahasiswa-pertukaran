@@ -1,0 +1,27 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}{{ e.judul }}{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>{{ e.judul }}</h2><p>Tambah, ubah, atau hapus data. Gunakan kotak cari dan klik judul kolom untuk mengurutkan.</p></div>
+  <button class="btn emas" id="btn-tambah">{{ ikon('plus') }} Tambah</button></div>
+<div class="card">
+  <div class="filter" id="filter"></div>
+  <table class="tbl" data-tabel data-cari="Cari {{ e.judul|lower }}..." data-baris="10">
+    <thead><tr>{% for k, label in e.kolom %}<th data-urut{% if k in ('sks','semester','anggota','jumlah_prodi') %}="angka"{% endif %}>{{ label }}</th>{% endfor %}<th></th></tr></thead>
+    <tbody>{% for r in rows %}
+      <tr data-id="{{ r.id }}">
+        {% for k, label in e.kolom %}<td>{% if k == e.badge %}<span class="badge {{ 'ok' if r[k] == 'Aktif' else 'warn' }}">{{ r[k] }}</span>{% else %}{{ r[k] }}{% endif %}</td>{% endfor %}
+        <td class="aksi">
+          {% for a in e.aksi or [] %}<button class="btn sm" data-aksi="x{{ loop.index0 }}">{{ a.label }}</button>{% endfor %}
+          <button class="btn sm" data-aksi="ubah">{{ ikon('edit') }} Ubah</button>
+          <button class="btn bahaya sm" data-aksi="hapus" aria-label="Hapus">{{ ikon('trash') }}</button></td>
+      </tr>{% endfor %}</tbody></table>
+</div>
+<div class="modal-bg" id="m-form"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-judul">
+  <div class="modal-h"><h3 id="m-judul"></h3><button class="x" data-tutup aria-label="Tutup">{{ ikon('x') }}</button></div>
+  <form id="f-crud" novalidate class="modal-b"></form>
+  <div class="modal-f"><button class="btn garis" data-tutup>Batal</button><button class="btn pri" id="btn-simpan">Simpan</button></div>
+</div></div>
+<script type="application/json" id="cfg">{{ cfg | tojson }}</script>
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='js/crud.js') }}"></script>{% endblock %}

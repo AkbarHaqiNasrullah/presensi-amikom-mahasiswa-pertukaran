@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token() }}">
+<title>{% block judul %}{% endblock %} | {{ NAMA_APP }}</title>
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head><body>
+{% from "shared/ikon.html" import ikon %}
+{% set ep = request.endpoint %}
+{% macro item(url, ik, teks, aktif, n=0) -%}
+<a href="{{ url }}" class="{{ 'aktif' if aktif }}" {% if aktif %}aria-current="page"{% endif %}>{{ ikon(ik) }} {{ teks }}{% if n %}<span class="n">{{ n }}</span>{% endif %}</a>
+{%- endmacro %}
+<div class="app">
+  <aside class="side" id="side">
+    <a class="brand" href="/"><img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo"><span><b>Presensi Mahasiswa Pertukaran</b><small>Universitas Amikom Yogyakarta</small></span></a>
+    <nav class="menu" aria-label="Menu utama">
+      <div class="menu-judul">Menu</div>
+      {{ item(url_for('views.beranda'), 'home', 'Beranda', ep == 'views.beranda') }}
+      {{ item(url_for('views.jadwal'), 'calendar', 'Jadwal Kuliah', ep == 'views.jadwal') }}
+      {{ item(url_for('views.kelas_saya'), 'users', 'Mahasiswa di Kelas', ep == 'views.kelas_saya') }}
+      {{ item(url_for('views.rekap'), 'clipboard', 'Rekap Absensi', ep == 'views.rekap') }}
+      {{ item(url_for('views.sandi'), 'key', 'Ganti Kata Sandi', ep == 'views.sandi') }}
+      {% if user.role == 'admin' %}
+      <div class="menu-judul">Khusus Admin</div>
+      {% set ent = request.view_args.ent if request.view_args else '' %}
+      {{ item('/admin/dosen', 'user', 'Akun Dosen', ent == 'dosen', badge_dosen) }}
+      {{ item('/admin/mahasiswa', 'users', 'Data Mahasiswa', ent == 'mahasiswa') }}
+      {{ item('/admin/fakultas', 'building', 'Fakultas', ent == 'fakultas') }}
+      {{ item('/admin/prodi', 'book', 'Program Studi', ent == 'prodi') }}
+      {{ item('/admin/matakuliah', 'book', 'Mata Kuliah', ent == 'matakuliah') }}
+      {{ item('/admin/kelas', 'users', 'Kelas', ent == 'kelas') }}
+      {{ item('/admin/ruang', 'door', 'Ruang', ent == 'ruang') }}
+      {{ item('/admin/permintaan-sandi', 'lock', 'Permintaan Sandi', ent == 'permintaan-sandi', badge_sandi) }}
+      {% endif %}
+      <div class="menu-judul">Tautan</div>
+      <a href="{{ url_absen }}" target="_blank" rel="noopener">{{ ikon('external') }} Buka Web Absen Mahasiswa</a>
+    </nav>
+    <div class="side-bawah">
+      <div class="akun"><b>{{ user.nama }}</b><span class="mut" style="color:#b9a3de">{{ user.username }}</span><br><span class="badge">{{ 'Admin' if user.role == 'admin' else 'Dosen' }}</span></div>
+      <form method="post" action="{{ url_for('auth.logout') }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="btn blok" style="background:rgba(255,255,255,.12);color:#fff">{{ ikon('logout') }} Keluar</button></form>
+    </div>
+  </aside>
+  <div class="scrim"></div>
+  <div class="main">
+    <header class="top">
+      <button class="btn garis sm burger" id="burger" aria-label="Buka menu">{{ ikon('menu') }}</button>
+      <h1>{% block heading %}{{ self.judul() }}{% endblock %}</h1>
+      <div class="jam"><b data-jam></b><small data-tanggal></small></div>
+    </header>
+    <main class="isi">{% block isi %}{% endblock %}</main>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+<script src="{{ url_for('static', filename='js/tabel.js') }}"></script>
+{% block skrip %}{% endblock %}
+</body></html>

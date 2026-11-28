@@ -1,0 +1,49 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Beranda{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2 style="font-size:1.5rem">Halo, {{ user.nama }} 👋</h2>
+  <p>Ringkasan presensi mahasiswa pertukaran Universitas Amikom Yogyakarta.</p></div>
+  <span class="chip emas">{{ ikon('calendar') }} Hari ini: {{ hari }}, {{ periode.tanggal }}</span></div>
+
+<div class="alert" style="background:#eef6ff;border-color:#bcd7f5" id="periode">{{ ikon('calendar') }}<span>
+  Perkuliahan saat ini: <b>{{ periode.teks }}</b> <span class="chip">{{ periode.jenis }}</span>
+  <small style="display:block;opacity:.75">Periode {{ periode.rentang }}. Semester Ganjil berjalan Agustus–Januari, Genap Februari–Juli.
+  Data jadwal yang dimuat di aplikasi ini berasal dari Semester Ganjil 2023/2024.</small></span></div>
+
+{% if user.role == 'admin' and (badge_dosen or badge_sandi) %}
+<div class="alert">{{ ikon('shield') }}<span>
+  {% if badge_dosen %}<b>{{ badge_dosen }}</b> akun dosen menunggu persetujuan — <a href="/admin/dosen">tinjau</a>. {% endif %}
+  {% if badge_sandi %}<b>{{ badge_sandi }}</b> pengajuan ganti sandi — <a href="/admin/permintaan-sandi">proses</a>.{% endif %}</span></div>
+{% endif %}
+
+<div class="grid g4 anim" style="margin-bottom:1rem">
+  <div class="card stat"><div class="lg">{{ ikon('users') }}</div><div><b>{{ stat.mahasiswa }}</b><span>Mahasiswa</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('user') }}</div><div><b>{{ stat.dosen }}</b><span>Dosen aktif</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('calendar') }}</div><div><b>{{ stat.jadwal }}</b><span>Jadwal kuliah ({{ stat.kelas }} kelas)</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('check') }}</div><div><b>{{ stat.hadir_hari_ini }}</b><span>Presensi hari ini</span></div></div>
+</div>
+
+<div class="grid g2" style="margin-bottom:1rem">
+  <div class="card"><div class="card-h"><h3>Presensi 7 hari terakhir</h3></div>
+    <div class="bars" role="img" aria-label="Grafik jumlah presensi 7 hari terakhir">
+      {% for g in grafik %}<div class="bar {{ 'nol' if g.n == 0 }}"><b>{{ g.n }}</b><i style="height:{{ (g.n / maks * 100)|round|int }}%;animation-delay:{{ loop.index0 * 70 }}ms"></i><span>{{ g.hari }}<br>{{ g.label }}</span></div>{% endfor %}
+    </div></div>
+  <div class="card"><div class="card-h"><h3>Per fakultas</h3></div>
+    <ul class="daftar-mini">{% for f in per_fak %}<li><span><b>{{ f.nama }}</b></span><span class="mut sm">{{ f.mhs }} mhs · {{ f.dosen }} dosen</span></li>{% endfor %}</ul></div>
+</div>
+
+<div class="grid g2">
+  <div class="card"><div class="card-h"><h3>Jadwal hari ini ({{ hari }})</h3><a class="btn sm" href="/jadwal">Semua jadwal</a></div>
+    {% if jadwal_hari %}<ul class="daftar-mini">{% for j in jadwal_hari %}
+      <li><span class="mini-jam">{{ j.jam_mulai }}–{{ j.jam_selesai }}</span>
+        <span style="flex:1"><b>{{ j.mk_nama }}</b> <span class="badge {{ 'info' if j.jenis == 'T' else 'warn' }}" title="{{ JENIS[j.jenis] }}">{{ j.jenis }}</span> {% if j.milik_saya %}<span class="badge info">Jadwal saya</span>{% endif %}<br>
+          <small class="mut">{{ j.kelas }} · {{ j.pengganti or j.dosen }}{% if j.pengganti %} <span class="badge warn">pengganti</span>{% endif %}</small></span>
+        <span class="chip">{{ ikon('door') }} {{ j.ruang }}</span></li>{% endfor %}</ul>
+    {% else %}<div class="kosong">Tidak ada jadwal kuliah hari ini.</div>{% endif %}</div>
+  <div class="card"><div class="card-h"><h3>Presensi terbaru</h3><a class="btn sm" href="/rekap">Rekap</a></div>
+    {% if terbaru %}<ul class="daftar-mini">{% for p in terbaru %}<li><span><b>{{ p.nama }}</b><br><small class="mut">{{ p.mk }} · {{ p.tanggal }} {{ p.waktu }}</small></span>
+      <span class="badge {{ 'ok' if p.status == 'Hadir' else 'warn' }}">{{ p.status }}</span></li>{% endfor %}</ul>
+    {% else %}<div class="kosong">Belum ada presensi. Coba lewat <a href="{{ url_absen }}" target="_blank" rel="noopener">Web Absen</a>.</div>{% endif %}</div>
+</div>
+{% endblock %}

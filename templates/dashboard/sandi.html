@@ -1,0 +1,19 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Ganti Kata Sandi{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>{{ 'Ganti Kata Sandi' if user.role == 'admin' else 'Ajukan Penggantian Kata Sandi' }}</h2>
+  <p>{% if user.role == 'admin' %}Kata sandi baru langsung berlaku.{% else %}Pengajuan akan diperiksa Admin. Kata sandi baru berlaku setelah disetujui.{% endif %}</p></div></div>
+<div class="grid g2" style="align-items:start">
+  <div class="card"><form data-api="/api/sandi" data-sukses="reset" novalidate>
+    <div class="field"><label for="lama">Kata sandi lama <span class="wajib">*</span></label><div class="pw"><input class="in" id="lama" name="lama" type="password" required autocomplete="current-password"></div></div>
+    <div class="field"><label for="baru">Kata sandi baru <span class="wajib">*</span></label><div class="pw"><input class="in" id="baru" name="baru" type="password" required data-sandi data-kekuatan autocomplete="new-password"></div><span class="bantuan">Minimal 8 karakter, kombinasi huruf dan angka.</span></div>
+    <div class="field"><label for="konfirmasi">Ulangi kata sandi baru <span class="wajib">*</span></label><div class="pw"><input class="in" id="konfirmasi" name="konfirmasi" type="password" required data-sama="#baru" autocomplete="new-password"></div></div>
+    {% if user.role == 'dosen' %}<div class="field"><label for="alasan">Catatan untuk Admin (opsional)</label><input class="in" id="alasan" name="alasan" maxlength="200"></div>{% endif %}
+    <button class="btn pri" type="submit">{{ ikon('key') }} {{ 'Simpan' if user.role == 'admin' else 'Kirim Pengajuan' }}</button></form></div>
+  {% if user.role == 'dosen' %}<div class="card"><div class="card-h"><h3>Riwayat pengajuan</h3></div>
+    {% if riwayat %}<ul class="daftar-mini">{% for r in riwayat %}<li><span>{{ r.dibuat }}<br><small class="mut">{{ r.alasan or '—' }}</small></span>
+      <span class="badge {{ {'menunggu':'warn','disetujui':'ok','ditolak':'bad'}[r.status] }}">{{ r.status|capitalize }}</span></li>{% endfor %}</ul>
+    {% else %}<div class="kosong">Belum ada pengajuan.</div>{% endif %}</div>{% endif %}
+</div>
+{% endblock %}

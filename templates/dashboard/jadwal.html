@@ -1,0 +1,63 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Jadwal Kuliah{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>Jadwal Kuliah</h2>
+  <p>{% if user.role == 'admin' %}Atur seluruh jadwal kuliah.{% else %}Anda dapat menambah jadwal di fakultas Anda dan mengubah dosen, kelas, hari, jam, dan ruang pada jadwal yang Anda ampu.{% endif %}</p></div>
+  <button class="btn emas" id="btn-tambah">{{ ikon('plus') }} Tambah Jadwal</button></div>
+<div class="card">
+  <div class="filter">
+    <div class="field"><label>Hari</label><select class="in" id="fl-hari"></select></div>
+    <div class="field"><label>Program Studi</label><select class="in" id="fl-prodi"></select></div>
+    <div class="field"><label>Jenis</label><select class="in" id="fl-jenis"><option value="">Semua (T/P)</option><option value="T">T - Teori</option><option value="P">P - Praktikum</option></select></div>
+    {% if user.role == 'dosen' %}<label class="chip" style="cursor:pointer;margin-bottom:.4rem"><input type="checkbox" id="fl-saya"> Hanya jadwal saya</label>{% endif %}
+  </div>
+  <table class="tbl" data-tabel data-cari="Cari mata kuliah, dosen, kelas, ruang..." data-baris="10">
+    <thead><tr><th data-urut>Hari</th><th data-urut>Jam</th><th data-urut>Mata Kuliah</th><th data-urut>T/P</th><th data-urut>Kelas</th><th data-urut>Dosen</th><th data-urut>Ruang</th><th></th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr data-id="{{ r.id }}" data-hari="{{ r.hari }}" data-prodi="{{ r.prodi_id }}" data-jenis="{{ r.jenis }}" data-saya="{{ 1 if user.id in (r.dosen_id, r.pengganti_id) else 0 }}">
+        <td data-v="{{ HARI.index(r.hari) if r.hari in HARI else 9 }}{{ r.jam_mulai }}">{% if r.hari == hari_ini %}<span class="badge ok">{{ r.hari }}</span>{% else %}{{ r.hari }}{% endif %}</td>
+        <td class="nowrap">{{ r.jam_mulai }}–{{ r.jam_selesai }}</td>
+        <td><b>{{ r.mk_nama }}</b><br><small class="mut">{{ r.mk_kode }} · {{ r.prodi }}</small></td>
+        <td data-v="{{ r.jenis }}"><span class="badge {{ 'info' if r.jenis == 'T' else 'warn' }}" title="{{ JENIS[r.jenis] }}">{{ r.jenis }}</span></td>
+        <td>{{ r.kelas }}</td>
+        <td>{{ r.dosen }}{% if r.pengganti %}<br><span class="badge warn">Pengganti: {{ r.pengganti }}</span>{% endif %}{% if r.catatan %}<br><small class="mut">{{ r.catatan }}</small>{% endif %}</td>
+        <td><span class="chip">{{ r.ruang }}</span></td>
+        <td class="aksi">{% if r.bisa_ubah %}<button class="btn sm" data-aksi="ubah">{{ ikon('edit') }} Ubah</button>{% endif %}
+          {% if user.role == 'admin' %}<button class="btn bahaya sm" data-aksi="hapus" aria-label="Hapus">{{ ikon('trash') }}</button>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody></table>
+</div>
+
+<div class="modal-bg" id="m-form"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="m-judul">
+  <div class="modal-h"><h3 id="m-judul">Jadwal</h3><button class="x" data-tutup aria-label="Tutup">{{ ikon('x') }}</button></div>
+  <form id="f-jadwal" novalidate class="modal-b">
+    <div id="f-galat"></div>
+    <div class="alert" id="info-edit" hidden style="background:var(--info-bg);color:#17407f">{{ ikon('shield') }}<span>Saat mengubah jadwal, yang dapat diganti: dosen, dosen pengganti, kelas, hari, jam, dan ruang. Fakultas, program studi, mata kuliah, dan jenis (T/P) dikunci untuk Dosen.</span></div>
+    <div class="baris">
+      <div class="field"><label for="f-fakultas">Fakultas <span class="wajib">*</span></label><select class="in" id="f-fakultas" required></select></div>
+      <div class="field"><label for="f-prodi">Program Studi <span class="wajib">*</span></label><select class="in" id="f-prodi" required></select></div>
+    </div>
+    <div class="baris">
+      <div class="field"><label for="f-dosen">Dosen Pengajar <span class="wajib">*</span></label><select class="in" id="f-dosen" required></select><span class="bantuan">Hanya dosen dari fakultas yang dipilih.</span></div>
+      <div class="field"><label for="f-pengganti">Dosen Pengganti / Pengajar Kedua</label><select class="in" id="f-pengganti"></select></div>
+    </div>
+    <div class="baris">
+      <div class="field"><label for="f-kelas">Kelas <span class="wajib">*</span></label><select class="in" id="f-kelas" required></select></div>
+      <div class="field"><label for="f-mk">Mata Kuliah <span class="wajib">*</span></label><select class="in" id="f-mk" required></select></div>
+    </div>
+    <div class="field"><label for="f-jenis">Jenis <span class="wajib">*</span></label>
+      <select class="in" id="f-jenis" required><option value="T">T - Teori</option><option value="P">P - Praktikum</option></select></div>
+    <div class="baris">
+      <div class="field"><label for="f-hari">Hari <span class="wajib">*</span></label><select class="in" id="f-hari" required></select></div>
+      <div class="field"><label for="f-jam">Jam Kuliah <span class="wajib">*</span></label><select class="in" id="f-jam" required></select></div>
+    </div>
+    <div class="field"><label for="f-ruang">Ruang <span class="wajib">*</span></label><select class="in" id="f-ruang" required></select></div>
+  </form>
+  <div class="modal-f"><button class="btn garis" data-tutup>Batal</button><button class="btn pri" id="btn-simpan">Simpan Jadwal</button></div>
+</div></div>
+<script type="application/json" id="cfg">{{ {"opsi": opsi, "rows": rows_by_id, "me": {"role": user.role, "fakultas_id": user.fakultas_id}, "hari_ini": hari_ini, "jenis": JENIS} | tojson }}</script>
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='js/jadwal.js') }}"></script>{% endblock %}

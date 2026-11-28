@@ -1,0 +1,192 @@
+/* =========================================================
+   Presensi Mahasiswa Pertukaran - Universitas Amikom Yogyakarta
+   Satu file CSS untuk Dashboard & Web Absen.
+   Warna utama: ungu Amikom + emas.  Ubah di bagian :root.
+   ========================================================= */
+:root{
+  --u900:#240d42; --u800:#341463; --u700:#4a1d82; --u600:#5f2aa3; --u500:#7a45c4; --u200:#d9c9f1; --u100:#efe8fa; --u50:#f7f3fd;
+  --emas:#f5b81c; --emas-d:#d99a00; --emas-l:#fff3cf;
+  --bg:#f5f2fa; --card:#fff; --tx:#1f1630; --mut:#6b617d; --line:#e6dff1;
+  --ok:#17935c; --ok-bg:#e2f6ec; --bad:#d3304a; --bad-bg:#fde7ea; --warn:#b97800; --warn-bg:#fff3d1; --info:#2563c9; --info-bg:#e5eefc;
+  --r:14px; --sh:0 1px 2px rgba(36,13,66,.06),0 8px 24px rgba(36,13,66,.07); --sh-lg:0 20px 60px rgba(36,13,66,.25);
+  --font:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--tx);line-height:1.5;font-size:15px}
+h1,h2,h3{line-height:1.2;margin:0 0 .4em;letter-spacing:-.01em} h1{font-size:1.65rem} h2{font-size:1.2rem} h3{font-size:1rem}
+a{color:var(--u600)} img{max-width:100%}
+.mut{color:var(--mut)} .sm{font-size:.85rem} .tr{text-align:right} .tc{text-align:center} .nowrap{white-space:nowrap}
+.ikon{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.2em}
+:focus-visible{outline:3px solid var(--emas);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- Tombol ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border:0;border-radius:10px;padding:.62rem 1.05rem;font:inherit;font-weight:600;cursor:pointer;
+  background:var(--u100);color:var(--u700);text-decoration:none;transition:transform .12s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(74,29,130,.18)} .btn:active{transform:none}
+.btn.pri{background:linear-gradient(135deg,var(--u600),var(--u700));color:#fff}
+.btn.emas{background:var(--emas);color:#2b1c00} .btn.emas:hover{background:#ffc936}
+.btn.bahaya{background:var(--bad-bg);color:var(--bad)} .btn.bahaya.pen{background:var(--bad);color:#fff}
+.btn.garis{background:transparent;border:1.5px solid var(--line);color:var(--tx)}
+.btn.sm{padding:.35rem .7rem;font-size:.85rem;border-radius:8px} .btn.blok{width:100%}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.btn .spin{width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:putar .7s linear infinite}
+@keyframes putar{to{transform:rotate(360deg)}}
+
+/* ---------- Form ---------- */
+.field{margin-bottom:1rem} .field label{display:block;font-weight:600;font-size:.88rem;margin-bottom:.3rem}
+.field label .wajib{color:var(--bad)}
+.in,select.in,textarea.in{width:100%;padding:.66rem .8rem;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--tx);transition:border-color .15s,box-shadow .15s}
+.in:focus{outline:0;border-color:var(--u500);box-shadow:0 0 0 4px rgba(122,69,196,.15)}
+.in[readonly]{background:var(--u50);color:var(--u800);font-weight:600}
+.in:disabled{background:#f0edf5;color:#8b8398;cursor:not-allowed}
+.field.salah .in{border-color:var(--bad);box-shadow:0 0 0 4px rgba(211,48,74,.1)}
+.field.benar .in{border-color:var(--ok)}
+.err{display:block;color:var(--bad);font-size:.8rem;min-height:0;margin-top:.25rem;animation:geser .2s}
+.bantuan{display:block;color:var(--mut);font-size:.78rem;margin-top:.2rem}
+.pw{position:relative} .pw .in{padding-right:2.8rem}
+.pw button{position:absolute;right:.4rem;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--mut);cursor:pointer;padding:.4rem;border-radius:8px}
+.pw button:hover{background:var(--u100);color:var(--u700)}
+.meter{height:5px;border-radius:5px;background:var(--line);margin-top:.4rem;overflow:hidden} .meter i{display:block;height:100%;width:0;transition:width .25s,background .25s}
+.baris{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem} @media(max-width:560px){.baris{grid-template-columns:1fr}}
+
+/* ---------- Kartu, lencana, tab ---------- */
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:1.25rem;border:1px solid rgba(230,223,241,.6)}
+.card.flat{box-shadow:none}
+.card-h{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-bottom:.9rem}
+.card-h h2,.card-h h3{margin:0}
+.badge{display:inline-block;padding:.12rem .6rem;border-radius:99px;font-size:.76rem;font-weight:700;background:var(--u100);color:var(--u700)}
+.badge.ok{background:var(--ok-bg);color:var(--ok)} .badge.bad{background:var(--bad-bg);color:var(--bad)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)} .badge.info{background:var(--info-bg);color:var(--info)}
+.tabs{display:flex;gap:.3rem;border-bottom:2px solid var(--line);margin-bottom:1rem;overflow-x:auto}
+.tabs button{border:0;background:none;font:inherit;font-weight:600;color:var(--mut);padding:.6rem 1rem;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tabs button.aktif{color:var(--u700);border-color:var(--emas)}
+.kosong{text-align:center;color:var(--mut);padding:2rem 1rem}
+
+/* ---------- Tabel (dengan pencarian & urut) ---------- */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table.tbl{width:100%;border-collapse:collapse;font-size:.92rem}
+.tbl th{background:var(--u50);color:var(--u800);text-align:left;font-weight:700;padding:.7rem .85rem;white-space:nowrap;border-bottom:1px solid var(--line);position:sticky;top:0}
+.tbl td{padding:.65rem .85rem;border-bottom:1px solid #f0ebf6;vertical-align:middle}
+.tbl tbody tr{transition:background .12s} .tbl tbody tr:hover{background:#fbf9fe} .tbl tr:last-child td{border-bottom:0}
+.tbl th[data-urut]{cursor:pointer;user-select:none} .tbl th[data-urut]::after{content:" \2195";color:#b9aed0;font-size:.8em}
+.tbl th.asc::after{content:" \25B2";color:var(--u600)} .tbl th.desc::after{content:" \25BC";color:var(--u600)}
+.tbl .aksi{white-space:nowrap;text-align:right} .tbl .aksi .btn{margin-left:.25rem}
+.tbl-bar{display:flex;gap:.75rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:.75rem}
+.cari{position:relative;flex:1;min-width:200px;max-width:340px} .cari .ikon{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--mut)}
+.cari .in{padding-left:2.4rem}
+.tbl-foot{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin-top:.75rem;font-size:.85rem;color:var(--mut)}
+.pager{display:flex;gap:.25rem} .pager button{border:1px solid var(--line);background:#fff;border-radius:8px;min-width:2rem;padding:.3rem .55rem;cursor:pointer;font:inherit}
+.pager button.aktif{background:var(--u600);border-color:var(--u600);color:#fff} .pager button:disabled{opacity:.4;cursor:default}
+.filter{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end;margin-bottom:.9rem} .filter .field{margin:0;min-width:170px}
+.chip{display:inline-flex;align-items:center;gap:.3rem;background:var(--u100);color:var(--u700);border-radius:8px;padding:.1rem .5rem;font-size:.8rem;font-weight:600}
+.chip.emas{background:var(--emas-l);color:#7a5200}
+
+/* ---------- Modal & toast ---------- */
+.modal-bg{position:fixed;inset:0;background:rgba(26,8,48,.55);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;padding:1rem;z-index:60}
+.modal-bg.buka{display:flex;animation:muncul .18s}
+.modal{background:#fff;border-radius:18px;box-shadow:var(--sh-lg);width:min(560px,100%);max-height:92vh;overflow:auto;animation:naik .22s}
+.modal-h{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:1}
+.modal-h h3{margin:0;font-size:1.1rem} .modal-b{padding:1.3rem 1.4rem} .modal-f{display:flex;justify-content:flex-end;gap:.6rem;padding:0 1.4rem 1.3rem}
+.x{border:0;background:none;cursor:pointer;color:var(--mut);padding:.35rem;border-radius:8px;display:grid} .x:hover{background:var(--u100);color:var(--u700)}
+#toasts{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;flex-direction:column;gap:.6rem;width:min(380px,calc(100vw - 2rem))}
+.toast{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border-left:5px solid var(--u600);border-radius:12px;box-shadow:var(--sh-lg);padding:.85rem 1rem;animation:masuk .3s}
+.toast.ok{border-color:var(--ok)} .toast.ok .ikon{color:var(--ok)} .toast.bad{border-color:var(--bad)} .toast.bad .ikon{color:var(--bad)}
+.toast.keluar{animation:keluar .25s forwards} .toast b{display:block}
+@keyframes muncul{from{opacity:0}} @keyframes naik{from{opacity:0;transform:translateY(16px) scale(.97)}}
+@keyframes masuk{from{opacity:0;transform:translateX(30px)}} @keyframes keluar{to{opacity:0;transform:translateX(30px)}}
+@keyframes geser{from{opacity:0;transform:translateY(-3px)}}
+@keyframes naik-pelan{from{opacity:0;transform:translateY(14px)}}
+.anim>*{animation:naik-pelan .45s both} .anim>*:nth-child(2){animation-delay:.06s}.anim>*:nth-child(3){animation-delay:.12s}.anim>*:nth-child(4){animation-delay:.18s}.anim>*:nth-child(5){animation-delay:.24s}
+
+/* ---------- Layout dashboard ---------- */
+.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.scrim{display:none}  /* overlay menu mobile; jangan ikut jadi sel grid di desktop */
+.side{background:linear-gradient(180deg,var(--u900),var(--u800) 60%,#3a1670);color:#e9defb;padding:1.1rem .85rem;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column}
+.brand{display:flex;gap:.7rem;align-items:center;padding:.3rem .5rem 1.1rem;color:#fff;text-decoration:none}
+.brand img{width:42px;height:42px;border-radius:12px;background:#fff;padding:3px;object-fit:contain}
+.brand b{display:block;font-size:.95rem;line-height:1.2} .brand small{color:var(--emas);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.menu-judul{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#a58bd2;padding:1rem .7rem .35rem}
+.menu a{display:flex;align-items:center;gap:.7rem;padding:.6rem .75rem;border-radius:10px;color:#e9defb;text-decoration:none;font-weight:500;margin-bottom:2px;transition:background .15s,transform .15s}
+.menu a:hover{background:rgba(255,255,255,.1);transform:translateX(2px)}
+.menu a.aktif{background:var(--emas);color:#2b1c00;font-weight:700}
+.menu .n{margin-left:auto;background:var(--bad);color:#fff;border-radius:99px;font-size:.72rem;padding:0 .45rem;font-weight:700}
+.side-bawah{margin-top:auto;padding-top:1rem}
+.akun{background:rgba(255,255,255,.08);border-radius:12px;padding:.75rem;margin-bottom:.6rem;font-size:.85rem}
+.akun b{display:block;color:#fff} .akun .badge{margin-top:.25rem;background:var(--emas);color:#2b1c00}
+.main{min-width:0;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:.8rem;padding:.85rem 1.6rem;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top h1{font-size:1.15rem;margin:0}
+.top .jam{margin-left:auto;text-align:right;line-height:1.2} .jam b{font-size:1.05rem;color:var(--u700);font-variant-numeric:tabular-nums} .jam small{display:block;color:var(--mut);font-size:.75rem}
+.burger{display:none}
+.isi{padding:1.5rem 1.6rem 3rem;max-width:1280px;width:100%}
+.hal-h{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.hal-h p{margin:0;color:var(--mut)}
+.grid{display:grid;gap:1rem} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:1.4fr 1fr} .g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)} .g2{grid-template-columns:1fr}}
+@media(max-width:560px){.g4,.g3{grid-template-columns:1fr 1fr}.isi{padding:1rem 1rem 3rem}.top{padding:.7rem 1rem}}
+@media(max-width:900px){
+  .app{grid-template-columns:1fr}
+  .side{position:fixed;left:0;top:0;bottom:0;width:272px;z-index:50;transform:translateX(-102%);transition:transform .25s;box-shadow:var(--sh-lg)}
+  .side.buka{transform:none} .burger{display:inline-grid}
+  .scrim{position:fixed;inset:0;background:rgba(26,8,48,.5);z-index:40;display:none} .scrim.buka{display:block}
+  .top .jam small{display:none}
+}
+.stat{display:flex;gap:.9rem;align-items:center;padding:1.1rem}
+.stat .lg{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--u100);color:var(--u600);font-size:1.3rem;flex:none}
+.stat:nth-child(2) .lg{background:var(--emas-l);color:var(--emas-d)} .stat:nth-child(3) .lg{background:var(--ok-bg);color:var(--ok)} .stat:nth-child(4) .lg{background:var(--info-bg);color:var(--info)}
+.stat b{display:block;font-size:1.6rem;line-height:1;font-variant-numeric:tabular-nums} .stat span{color:var(--mut);font-size:.85rem}
+.bars{display:flex;align-items:flex-end;gap:.7rem;height:170px;padding-top:.5rem}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:.3rem;font-size:.78rem;color:var(--mut)}
+.bar i{display:block;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,var(--u500),var(--u700));min-height:4px;transform-origin:bottom;animation:tumbuh .7s both}
+.bar.nol i{background:var(--line)} .bar b{color:var(--tx);font-size:.82rem}
+@keyframes tumbuh{from{transform:scaleY(0)}}
+.alert{display:flex;gap:.7rem;padding:.8rem 1rem;border-radius:12px;background:var(--warn-bg);color:#6b4600;margin-bottom:1rem;align-items:center;flex-wrap:wrap}
+.alert a{font-weight:700;color:inherit}
+.daftar-mini{list-style:none;margin:0;padding:0} .daftar-mini li{display:flex;gap:.7rem;justify-content:space-between;padding:.6rem 0;border-bottom:1px solid #f0ebf6;align-items:center}
+.daftar-mini li:last-child{border:0}
+.mini-jam{font-variant-numeric:tabular-nums;font-weight:700;color:var(--u700);min-width:5.4rem}
+
+/* ---------- Halaman Login / Daftar ---------- */
+.auth{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.auth-visual{position:relative;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:3rem;background:var(--u900) url("../img/gedung-amikom.jpg") center/cover;overflow:hidden}
+.auth-visual::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,13,66,.25),rgba(36,13,66,.92) 85%)}
+.auth-visual>*{position:relative}
+.auth-visual img.lg{width:64px;height:64px;background:#fff;border-radius:16px;padding:5px;margin-bottom:1.2rem;animation:naik-pelan .6s both}
+.auth-visual h2{font-size:2rem;margin-bottom:.5rem;animation:naik-pelan .6s .08s both} .auth-visual p{max-width:30rem;color:#e2d5f6;animation:naik-pelan .6s .16s both}
+.auth-visual ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.45rem;animation:naik-pelan .6s .24s both} .auth-visual li{display:flex;gap:.55rem;align-items:center;color:#f3ebff}
+.auth-visual li .ikon{color:var(--emas)}
+.auth-panel{display:flex;align-items:center;justify-content:center;padding:2rem 1.4rem;background:var(--bg)}
+.auth-card{width:min(440px,100%);animation:naik-pelan .5s both}
+.auth-card h1{font-size:1.7rem} .auth-card .sub{color:var(--mut);margin-bottom:1.5rem}
+.auth-card .alt{text-align:center;margin-top:1.2rem;color:var(--mut)}
+.akun-demo{margin-top:1.4rem;background:var(--emas-l);border-radius:12px;padding:.8rem 1rem;font-size:.85rem;color:#5e4200}
+.akun-demo button{border:0;background:none;color:var(--u700);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;padding:0}
+@media(max-width:900px){.auth{grid-template-columns:1fr}.auth-visual{min-height:230px;padding:1.6rem}.auth-visual h2{font-size:1.4rem}.auth-visual ul{display:none}}
+.sukses-box{text-align:center;padding:1rem 0} .centang{width:76px;height:76px;margin:0 auto 1rem;border-radius:50%;background:var(--ok-bg);color:var(--ok);display:grid;place-items:center;animation:pop .5s}
+.centang .ikon{width:38px;height:38px;stroke-width:3}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+
+/* ---------- Halaman Absen Mahasiswa ---------- */
+.absen-bg{min-height:100vh;background:linear-gradient(180deg,rgba(36,13,66,.88),rgba(36,13,66,.96)),url("../img/gedung-amikom.jpg") center/cover fixed}
+.absen-wrap{max-width:1040px;margin:0 auto;padding:1.4rem 1rem 3rem}
+.absen-top{display:flex;align-items:center;gap:.8rem;color:#fff;margin-bottom:1.4rem;flex-wrap:wrap}
+.absen-top img{width:48px;height:48px;border-radius:13px;background:#fff;padding:4px}
+.absen-top b{display:block;font-size:1.05rem} .absen-top small{color:var(--emas)} .absen-top a{margin-left:auto;color:#d9c9f1;font-size:.85rem}
+.absen-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:1.2rem;align-items:start} @media(max-width:860px){.absen-grid{grid-template-columns:1fr}}
+.jam-besar{text-align:center;padding:1.4rem 1rem;background:linear-gradient(135deg,var(--u600),var(--u800));color:#fff;border-radius:var(--r);margin-bottom:1rem}
+.jam-besar b{display:block;font-size:2.8rem;letter-spacing:.02em;font-variant-numeric:tabular-nums;line-height:1.1} .jam-besar span{color:#e2d5f6}
+.hasil{display:none;text-align:center;padding:1rem 0} .hasil.tampil{display:block;animation:pop .45s}
+.hasil h3{font-size:1.15rem;margin-bottom:.2rem}
+.ganti{margin-top:.8rem}
+
+/* ---------- Halaman error ---------- */
+.err-hal{min-height:100vh;display:grid;place-items:center;padding:1.5rem;background:linear-gradient(160deg,var(--u900),var(--u700))}
+.err-card{background:#fff;border-radius:22px;padding:2.4rem 2rem;max-width:460px;text-align:center;box-shadow:var(--sh-lg);animation:pop .45s}
+.err-kode{font-size:4.2rem;font-weight:800;color:var(--u600);line-height:1}
+.err-card .ikon-besar{width:70px;height:70px;border-radius:50%;background:var(--bad-bg);color:var(--bad);display:grid;place-items:center;margin:0 auto 1rem}
+.err-card .ikon-besar .ikon{width:34px;height:34px}
+@media print{.side,.top,.btn,.tbl-bar,.filter{display:none!important}.app{display:block}}
+
+/* atribut hidden harus selalu menyembunyikan elemen (mis. catatan "dikunci" pada form ubah jadwal untuk Admin) */
+[hidden]{display:none !important}

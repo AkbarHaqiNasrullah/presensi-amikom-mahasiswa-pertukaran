@@ -1,0 +1,7351 @@
+{
+ "_keterangan": "Data jadwal CONTOH untuk demo (Fakultas Ilmu Komputer). Dosen dan mata kuliah mengikuti jadwal asli, tetapi hari, jam, dan ruang sudah diacak serta hanya sebagian kelas yang disertakan.",
+ "semester": "Ganjil 2023/2024",
+ "dosen": [
+  {
+   "username": "abd.mizwar.a.rahim",
+   "nama": "Abd. Mizwar A. Rahim, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "achmad.fauzi",
+   "nama": "Achmad Fauzi, SE, M.M., Dr.",
+   "prodi": "55201"
+  },
+  {
+   "username": "acihmah.sidauruk",
+   "nama": "Acihmah Sidauruk, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "ade.pujianto",
+   "nama": "Ade Pujianto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "aditya.rizki.yudiantika",
+   "nama": "Aditya Rizki Yudiantika, ST, M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "afifah.nur.aini",
+   "nama": "Afifah Nur Aini, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "agit.amrullah",
+   "nama": "Agit Amrullah, S.Kom., M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "agung.nugroho",
+   "nama": "Agung Nugroho, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "agung.pambudi",
+   "nama": "Agung Pambudi, ST, M.A",
+   "prodi": "55201"
+  },
+  {
+   "username": "agus.purwanto",
+   "nama": "Agus Purwanto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "ahlihi.masruro",
+   "nama": "Ahlihi Masruro, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "ahmad.ridwan",
+   "nama": "Ahmad Ridwan, S.Tr.T., M.T",
+   "prodi": "55201"
+  },
+  {
+   "username": "ahmad.sadi",
+   "nama": "Ahmad Sa`di, S.Kom, M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "ahmad.sumiyanto",
+   "nama": "Ahmad Sumiyanto, SE, M.Si",
+   "prodi": "57201"
+  },
+  {
+   "username": "ahmad.zaid.rahman",
+   "nama": "Ahmad Zaid Rahman, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "ainul.yaqin",
+   "nama": "Ainul Yaqin, M. Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "ajie.kusuma.wardhana",
+   "nama": "Ajie Kusuma Wardhana, S.Kom., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "akhmad.dahlan",
+   "nama": "Akhmad Dahlan, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "ali.mustopa",
+   "nama": "Ali Mustopa, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "alva.hendi.muhammad",
+   "nama": "Alva Hendi Muhammad, S.T, M.Eng., Dr",
+   "prodi": "56202"
+  },
+  {
+   "username": "amirudin.khorul.huda",
+   "nama": "Amirudin Khorul Huda, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "andi.sunyoto",
+   "nama": "Andi Sunyoto, M.Kom., Dr.",
+   "prodi": "56202"
+  },
+  {
+   "username": "andika.agus.slameto",
+   "nama": "Andika Agus Slameto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "andriyan.dwi.putra",
+   "nama": "Andriyan Dwi Putra, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "anggit.dwi.hartanto",
+   "nama": "Anggit Dwi Hartanto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "anggit.ferdita.nugraha",
+   "nama": "Anggit Ferdita Nugraha, S.T., M.Eng",
+   "prodi": "56202"
+  },
+  {
+   "username": "anna.baita",
+   "nama": "Anna Baita, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "april.purwanto",
+   "nama": "April Purwanto, S.Ag., M.E.I",
+   "prodi": "55401"
+  },
+  {
+   "username": "arif.akbarul.huda",
+   "nama": "Arif Akbarul Huda, S.Si, M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "arif.nur.rohman",
+   "nama": "Arif Nur Rohman, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "arifiyanto.hadinegoro",
+   "nama": "Arifiyanto Hadinegoro, S.Kom, MT",
+   "prodi": "55201"
+  },
+  {
+   "username": "arvin.claudy.frobenius",
+   "nama": "Arvin Claudy Frobenius, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "asro.nasiri",
+   "nama": "Asro Nasiri, Drs, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "atik.nurmasani",
+   "nama": "Atik Nurmasani, S.Kom., M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "azis.catur.laksono",
+   "nama": "Azis Catur Laksono, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "bahrun.ghozali",
+   "nama": "Bahrun Ghozali, S.Kom., M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "bambang.pilu.hartato",
+   "nama": "Bambang Pilu Hartato, S.Kom., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "bambang.sudaryatno",
+   "nama": "Bambang Sudaryatno, Drs., M.M.",
+   "prodi": "57201"
+  },
+  {
+   "username": "barka.satya",
+   "nama": "Barka Satya, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "bayu.setiaji",
+   "nama": "Bayu Setiaji, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "bernadhed",
+   "nama": "Bernadhed, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "bety.wulan.sari",
+   "nama": "Bety Wulan Sari, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "bhanu.sri.nugraha",
+   "nama": "Bhanu Sri Nugraha, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "buyut.khoirul.umri",
+   "nama": "Buyut Khoirul Umri, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "caraka.aji.pranata",
+   "nama": "Caraka Aji Pranata, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "deni.kurnianto.nugroho",
+   "nama": "Deni Kurnianto Nugroho, S.Pd., M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "dewi.anisa.istiqomah",
+   "nama": "Dewi Anisa Istiqomah, S.Pd., M.Cs",
+   "prodi": "55401"
+  },
+  {
+   "username": "dhani.ariatmanto",
+   "nama": "Dhani Ariatmanto, M.Kom, Dr.",
+   "prodi": "56202"
+  },
+  {
+   "username": "dhimas.adi.satria",
+   "nama": "Dhimas Adi Satria, S.Kom., M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "dina.maulina",
+   "nama": "Dina Maulina, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "dodi.setiawan.r",
+   "nama": "Dodi Setiawan R, S.Psi, MBA, Dr.",
+   "prodi": "57201"
+  },
+  {
+   "username": "donni.prabowo",
+   "nama": "Donni Prabowo, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "kumara.ari.yuana",
+   "nama": "Dr. Kumara Ari Yuana, ST, MT",
+   "prodi": "55201"
+  },
+  {
+   "username": "dwi.miyanto",
+   "nama": "Dwi Miyanto, S.ST., M.T",
+   "prodi": "59201"
+  },
+  {
+   "username": "dwi.nurani",
+   "nama": "Dwi Nurani, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "dwi.rahayu",
+   "nama": "Dwi Rahayu, S.Kom., M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "dyah.ayu.kusumawardani",
+   "nama": "Dyah Ayu Kusumawardani, S. Pd., M. Pd.",
+   "prodi": "59201"
+  },
+  {
+   "username": "edy.musoffa",
+   "nama": "Edy Musoffa, S.Ag, M.H",
+   "prodi": "55201"
+  },
+  {
+   "username": "efrat.tegris",
+   "nama": "Efrat Tegris, S.S., M.Pd",
+   "prodi": "56202"
+  },
+  {
+   "username": "eko.rahmat.slamet.hidayat.saputra",
+   "nama": "Eko Rahmat Slamet Hidayat Saputra, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "eko.tri.anggono",
+   "nama": "Eko Tri Anggono, S.E., M.M",
+   "prodi": "57401"
+  },
+  {
+   "username": "el.johan.kristama",
+   "nama": "El Johan Kristama, S.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "eli.pujastuti",
+   "nama": "Eli Pujastuti, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "enda.putri.atika",
+   "nama": "Enda Putri Atika, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "ermambang.bendung.wijaya",
+   "nama": "Ermambang Bendung Wijaya, S.Sn",
+   "prodi": "59201"
+  },
+  {
+   "username": "erni.seniwati",
+   "nama": "Erni Seniwati, S.Kom, M.Cs",
+   "prodi": "57201"
+  },
+  {
+   "username": "fauzia.anis.sekarningrum",
+   "nama": "Fauzia Anis Sekarningrum, S.T., M.T",
+   "prodi": "55201"
+  },
+  {
+   "username": "ferian.fauzi.abdulloh",
+   "nama": "Ferian Fauzi Abdulloh, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "ferry.wahyu.wibowo",
+   "nama": "Ferry Wahyu Wibowo, S.Si., M.Cs., Dr.",
+   "prodi": "55201"
+  },
+  {
+   "username": "firman.asharudin",
+   "nama": "Firman Asharudin, S.Kom, M.Kom",
+   "prodi": "56202"
+  },
+  {
+   "username": "fitriansyah",
+   "nama": "Fitriansyah, S.Si., M.Eng.",
+   "prodi": "57201"
+  },
+  {
+   "username": "fiyas.mahananing.puri",
+   "nama": "Fiyas Mahananing Puri, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "hana.nimashita",
+   "nama": "Hana Nimashita, M.A",
+   "prodi": "59201"
+  },
+  {
+   "username": "hanafi",
+   "nama": "Hanafi, S.Kom, M.Eng, PhD",
+   "prodi": "57201"
+  },
+  {
+   "username": "hanif.al.fatta",
+   "nama": "Hanif Al Fatta, S.Kom., M.Kom.",
+   "prodi": "57401"
+  },
+  {
+   "username": "haryoko",
+   "nama": "Haryoko, S.Kom, M.Cs",
+   "prodi": "59201"
+  },
+  {
+   "username": "hastari.utama",
+   "nama": "Hastari Utama, M.Cs",
+   "prodi": "55401"
+  },
+  {
+   "username": "hendra.kurniawan",
+   "nama": "Hendra Kurniawan, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "hendri.kurniawan.prakosa",
+   "nama": "Hendri Kurniawan Prakosa, S.Kom., M.Cs",
+   "prodi": "55201"
+  },
+  {
+   "username": "herda.dicky.ramandita",
+   "nama": "Herda Dicky Ramandita, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "heri.sismoro",
+   "nama": "Heri Sismoro, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "hermenegildus.agus.wibowo",
+   "nama": "Hermenegildus Agus Wibowo, S.S., M.Hum.",
+   "prodi": "55201"
+  },
+  {
+   "username": "hernandes.saranela",
+   "nama": "Hernandes Saranela, S.Sn",
+   "prodi": "59201"
+  },
+  {
+   "username": "i.gede.eka.susanto",
+   "nama": "I Gede Eka Susanto, ST, MM",
+   "prodi": "59201"
+  },
+  {
+   "username": "i.made.artha.agastya",
+   "nama": "I Made Artha Agastya, S.T., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "ibnu.hadi.purwanto",
+   "nama": "Ibnu Hadi Purwanto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "ichsan.wasiso",
+   "nama": "Ichsan Wasiso, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "ifraweri.raja.mangkuto.hp",
+   "nama": "Ifraweri Raja Mangkuto HP, S. Pd., M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "ika.asti.astuti",
+   "nama": "Ika Asti Astuti, S.Kom., M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "ika.destina.puspita",
+   "nama": "Ika Destina Puspita, S.S, M.A.",
+   "prodi": "55401"
+  },
+  {
+   "username": "ika.nur.fajri",
+   "nama": "Ika Nur Fajri, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "ike.verawati",
+   "nama": "Ike Verawati, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "ikmah",
+   "nama": "Ikmah, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "imam.ainudin.pirmansah",
+   "nama": "Imam Ainudin Pirmansah, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "inggrid.yanuar.risca.pratiwi",
+   "nama": "Inggrid Yanuar Risca Pratiwi, S.S.T., M.Tr.T.",
+   "prodi": "55201"
+  },
+  {
+   "username": "irma.rofni.wulandari",
+   "nama": "Irma Rofni Wulandari, S.Pd., M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "irma.suwarning.d",
+   "nama": "Irma Suwarning D, S.Psi., M.Psi",
+   "prodi": "55201"
+  },
+  {
+   "username": "irwan.oyong",
+   "nama": "Irwan Oyong, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "irwan.setiawanto",
+   "nama": "Irwan Setiawanto, S.Kom, M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "juarisman",
+   "nama": "Juarisman, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "junaidi",
+   "nama": "Junaidi, S.Ag., M.Hum, Dr.",
+   "prodi": "55201"
+  },
+  {
+   "username": "kalis.purwanto",
+   "nama": "Kalis Purwanto, Dr, MM",
+   "prodi": "55201"
+  },
+  {
+   "username": "kardilah.rohmat.hidayat",
+   "nama": "Kardilah Rohmat Hidayat, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "krisnawati",
+   "nama": "Krisnawati, S.Si., M.T.",
+   "prodi": "55201"
+  },
+  {
+   "username": "lia.ayu.ivanjelita",
+   "nama": "Lia Ayu Ivanjelita, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "lilis.dwi.farida",
+   "nama": "Lilis Dwi Farida, S.Kom, M.Eng",
+   "prodi": "57401"
+  },
+  {
+   "username": "lukman",
+   "nama": "Lukman, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "m.fairul.filza",
+   "nama": "M. Fairul Filza, S.Kom, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "m.nuraminudin",
+   "nama": "M. Nuraminudin, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "m.rudyanto.arief",
+   "nama": "M. Rudyanto Arief, S.T, M.T",
+   "prodi": "56202"
+  },
+  {
+   "username": "majid.rahardi",
+   "nama": "Majid Rahardi, S.Kom., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "marita.nurharjanti",
+   "nama": "Marita Nurharjanti, S.Pd., M.Pd",
+   "prodi": "55201"
+  },
+  {
+   "username": "marwan.noor.fauzy",
+   "nama": "Marwan Noor Fauzy, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "mei.p.kurniawan",
+   "nama": "Mei P Kurniawan, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "melany.mustika.dewi",
+   "nama": "Melany Mustika Dewi, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "miko.kastomo.putro",
+   "nama": "Miko Kastomo Putro, M.Kom.",
+   "prodi": "56202"
+  },
+  {
+   "username": "moch.farid.fauzi",
+   "nama": "Moch Farid Fauzi, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "muhammad.ainul.fikri",
+   "nama": "Muhammad Ainul Fikri, S.T., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "muhammad.misbahul.munir",
+   "nama": "Muhammad Misbahul Munir, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "muhammad.tofa.nurcholis",
+   "nama": "Muhammad Tofa Nurcholis, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "mulia.sulistiyono",
+   "nama": "Mulia Sulistiyono, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "muzakki.ahmad",
+   "nama": "Muzakki Ahmad, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "nadea.cipta.laksmita",
+   "nama": "Nadea Cipta Laksmita, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "nafiatun.sholihah",
+   "nama": "Nafiatun Sholihah, S.Kom., M.Cs",
+   "prodi": "55201"
+  },
+  {
+   "username": "netci.hesvindrati",
+   "nama": "Netci Hesvindrati, SE, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "niken.larasati",
+   "nama": "Niken Larasati, S.Kom, M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "nila.feby.puspitasari",
+   "nama": "Nila Feby Puspitasari, S.Kom, M.Cs",
+   "prodi": "55401"
+  },
+  {
+   "username": "ninik.tri.hartanti",
+   "nama": "Ninik Tri Hartanti, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "norhikmah",
+   "nama": "Norhikmah, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "novi.prisma.yunita",
+   "nama": "Novi Prisma Yunita, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "nur.hamid.sutanto",
+   "nama": "Nur Hamid Sutanto, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "nur.widjiyati",
+   "nama": "Nur Widjiyati, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "nuraini",
+   "nama": "Nur'aini, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "nuri.cahyono",
+   "nama": "Nuri Cahyono, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "petra.surya.mega.wijaya",
+   "nama": "Petra Surya Mega Wijaya, M.Si",
+   "prodi": "57201"
+  },
+  {
+   "username": "pramudhita.ferdiansyah",
+   "nama": "Pramudhita Ferdiansyah, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "raditya.wardhana",
+   "nama": "Raditya Wardhana, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "rafi.kurnia.rachbini",
+   "nama": "Rafi Kurnia Rachbini, S.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "ria.andriani",
+   "nama": "Ria Andriani, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "rifai.ahmad.musthofa",
+   "nama": "Rifai Ahmad Musthofa, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "rifda.faticha.alfa.aziza",
+   "nama": "Rifda Faticha Alfa Aziza, S.Kom., M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "rizki.mintari",
+   "nama": "Rizki Mintari, M.Pd",
+   "prodi": "59201"
+  },
+  {
+   "username": "rizky",
+   "nama": "Rizky, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "rizqi.sukma.kharisma",
+   "nama": "Rizqi Sukma Kharisma, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "rokhmatulloh.b.firmansyah",
+   "nama": "Rokhmatulloh B. Firmansyah, M.Kom",
+   "prodi": "59201"
+  },
+  {
+   "username": "rum.mohamad.andri.kr",
+   "nama": "Rum Mohamad Andri Kr, Ir, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "sharazita.dyah.anggita",
+   "nama": "Sharazita Dyah Anggita, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "sri.ngudi.wahyuni",
+   "nama": "Sri Ngudi Wahyuni, S.T., M.Kom.",
+   "prodi": "56202"
+  },
+  {
+   "username": "stevi.ema.wijayanti",
+   "nama": "Stevi Ema Wijayanti, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "supriatin",
+   "nama": "Supriatin, M.Kom",
+   "prodi": "57401"
+  },
+  {
+   "username": "surya.tri.atmaja.ramadhani",
+   "nama": "Surya Tri Atmaja Ramadhani, S.Kom., M.Eng",
+   "prodi": "57401"
+  },
+  {
+   "username": "sutarni",
+   "nama": "Sutarni, S.E, M.M",
+   "prodi": "57201"
+  },
+  {
+   "username": "theopilus.bayu.sasongko",
+   "nama": "Theopilus Bayu Sasongko, S.Kom, M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "tonny.hidayat",
+   "nama": "Tonny Hidayat, S.Kom., M.Kom., Ph.D",
+   "prodi": "56202"
+  },
+  {
+   "username": "toto.indriyatmoko",
+   "nama": "Toto Indriyatmoko, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "tri.susanto",
+   "nama": "Tri Susanto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "tristanto.ari.aji",
+   "nama": "Tristanto Ari Aji, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "uyock.anggoro.saputro",
+   "nama": "Uyock Anggoro Saputro, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "vikky.aprelia.windarni",
+   "nama": "Vikky Aprelia Windarni, S.Kom., M.Cs",
+   "prodi": "59201"
+  },
+  {
+   "username": "wahid.miftahul.ashari",
+   "nama": "Wahid Miftahul Ashari, S.Kom., M.T",
+   "prodi": "56202"
+  },
+  {
+   "username": "weka.kusumastiti",
+   "nama": "Weka Kusumastiti, M.Pd.",
+   "prodi": "59201"
+  },
+  {
+   "username": "wiji.nurastuti",
+   "nama": "Wiji Nurastuti, S.E., M.T.",
+   "prodi": "57201"
+  },
+  {
+   "username": "windha.mega.pradnya.d",
+   "nama": "Windha Mega Pradnya D, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "wiwi.widayani",
+   "nama": "Wiwi Widayani, M.Kom",
+   "prodi": "57201"
+  },
+  {
+   "username": "yana.hendriana",
+   "nama": "Yana Hendriana, S.T., M.Eng",
+   "prodi": "55201"
+  },
+  {
+   "username": "yoga.pristyanto",
+   "nama": "Yoga Pristyanto, S.Kom, M.Eng",
+   "prodi": "57201"
+  },
+  {
+   "username": "yoga.sahria",
+   "nama": "Yoga Sahria, M.Kom., C.STMI.",
+   "prodi": "59201"
+  },
+  {
+   "username": "yogi.piskonata",
+   "nama": "Yogi Piskonata, S.S, M.Kom",
+   "prodi": "55401"
+  },
+  {
+   "username": "yudha.riwanto",
+   "nama": "Yudha Riwanto, M.Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "yudi.sutanto",
+   "nama": "Yudi Sutanto, M. Kom",
+   "prodi": "55201"
+  },
+  {
+   "username": "yuli.astuti",
+   "nama": "Yuli Astuti, M.Kom",
+   "prodi": "57401"
+  }
+ ],
+ "matakuliah": [
+  {
+   "kode": "DM001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM002",
+   "nama": "Pendidikan Agama",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM005",
+   "nama": "Bahasa Inggris I",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM017",
+   "nama": "Komputer Grafis",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM022",
+   "nama": "Bahasa Inggris III",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM048",
+   "nama": "Pengantar Teknologi Informasi (setelah Uts)",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM061",
+   "nama": "Sistem Informasi Manajemen",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM063",
+   "nama": "Bahasa Indonesia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM074",
+   "nama": "Paket Program Aplikasi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM086",
+   "nama": "IT Project Management",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM099",
+   "nama": "Perancangan Basis Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM113",
+   "nama": "Fotografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM115",
+   "nama": "Digital Entrepreneurship",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM118",
+   "nama": "Matematika Bisnis",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM125",
+   "nama": "Konsep Perancangan Visual",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM127",
+   "nama": "Algoritma Struktur Data",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM135",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM151",
+   "nama": "Mobile Programming II",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM152",
+   "nama": "Web Programming II",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM162",
+   "nama": "Sistem Operasi",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM164",
+   "nama": "Multimedia Interaktif",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM168",
+   "nama": "Visualisasi Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM169",
+   "nama": "Penambangan Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM170",
+   "nama": "Pascaproduksi Multimedia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM178",
+   "nama": "Proyek E-Commerce Berbasis Mobile",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM179",
+   "nama": "Proyek E-Commerce Berbasis Website",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM180",
+   "nama": "Proyek Multimedia Interaktif",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57401"
+  },
+  {
+   "kode": "DT001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT002",
+   "nama": "Pendidikan Agama",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT003",
+   "nama": "Pendidikan Agama (non Muslim)",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT008",
+   "nama": "Bahasa Inggris I",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT019",
+   "nama": "Sistem Operasi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT032",
+   "nama": "Metodologi Penelitian",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT057",
+   "nama": "Algoritma dan Pemrograman",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT081",
+   "nama": "Multimedia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT090",
+   "nama": "Bahasa Indonesia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT094",
+   "nama": "Pengolahan Basisdata",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT096",
+   "nama": "Ekonomi Kreatif",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT097",
+   "nama": "Fotografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT098",
+   "nama": "Success Skill",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT104",
+   "nama": "Kepemimpinan",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT106",
+   "nama": "E-Commerce",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT130",
+   "nama": "Bahasa Inggris III",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT131",
+   "nama": "Pemrograman Phyton",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT132",
+   "nama": "Manajemen Stratejik",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT152",
+   "nama": "Struktur Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT153",
+   "nama": "Jaringan Komputer II",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT167",
+   "nama": "Komunikasi dan Negosiasi",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT168",
+   "nama": "Proyek Pemrograman Seluler",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT170",
+   "nama": "Perancangan Web 2",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT171",
+   "nama": "Pengantar Film Animasi 2d",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT172",
+   "nama": "Storyboard dan Animatic",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT173",
+   "nama": "Teknik Anatomi Dasar",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT174",
+   "nama": "Motion Grafik",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT185",
+   "nama": "Animasi Dasar",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT187",
+   "nama": "Organisasi dan Arsitektur Komputer",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55401"
+  },
+  {
+   "kode": "SI001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI002",
+   "nama": "Pendidikan Agama",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI003",
+   "nama": "Pendidikan Agama (non Muslim)",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI005",
+   "nama": "Bahasa Inggris I",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI025",
+   "nama": "Struktur Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI028",
+   "nama": "Multimedia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI040",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI042",
+   "nama": "Manajemen Strategik",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI061",
+   "nama": "Pengantar Teknologi Informasi (sebelum Uts)",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI065",
+   "nama": "Matematika Bisnis",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI085",
+   "nama": "Bahasa Pemrograman II",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI088",
+   "nama": "Bahasa Indonesia",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI113",
+   "nama": "Fotografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI118",
+   "nama": "Pemrograman Web Lanjut",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI120",
+   "nama": "Sistem Operasi",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI130",
+   "nama": "Success Skill",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI132",
+   "nama": "Manajemen Finansial",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI133",
+   "nama": "Logika dan Algoritma",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI134",
+   "nama": "Technopreneur",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI135",
+   "nama": "Keamanan Perangkat Lunak",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI136",
+   "nama": "Tugas Proyek Produk Kreatif",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI137",
+   "nama": "Tugas Proyek Creative Multimedia",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI152",
+   "nama": "Manajemen Proyek Teknologi Informasi",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI153",
+   "nama": "Tugas Proyek Digital Business",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI154",
+   "nama": "Pemrosesan dan Visualisasi Data",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI155",
+   "nama": "Sistem Rekomendasi",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI165",
+   "nama": "Virtual Experience",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI166",
+   "nama": "3d Environtment",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI167",
+   "nama": "Sistem Manajemen Basis Data Lanjut",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "57201"
+  },
+  {
+   "kode": "ST001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST002",
+   "nama": "Pendidikan Agama",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST003",
+   "nama": "Pendidikan Agama (non Muslim)",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST008",
+   "nama": "Bahasa Inggris I",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST023",
+   "nama": "Matematika Diskret",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST024",
+   "nama": "Bahasa Inggris III",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST044",
+   "nama": "Metode Numerik",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST046",
+   "nama": "Interaksi Manusia dan Komputer",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST068",
+   "nama": "Algoritma dan Pemrograman",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST073",
+   "nama": "Jaringan Komputer",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST081",
+   "nama": "Logika Informatika",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST094",
+   "nama": "Organisasi & Arsitektur Komputer",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST095",
+   "nama": "Multimedia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST101",
+   "nama": "Perancangan Film Kartun",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST108",
+   "nama": "E-Commerce",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST120",
+   "nama": "Bahasa Indonesia",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST122",
+   "nama": "Pemrograman Lanjut",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST127",
+   "nama": "Jaringan Komputer III",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST132",
+   "nama": "Infrastruktur Web dan Internet (sebelum Uts)",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST137",
+   "nama": "Kalkulus",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST138",
+   "nama": "Fotografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST139",
+   "nama": "Pengantar Ilmu Komputer",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST150",
+   "nama": "Kepemimpinan",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST151",
+   "nama": "Mikrokontroler",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST153",
+   "nama": "Big Data & Predictive Analytics Lanjut",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST154",
+   "nama": "Internet of Things",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST161",
+   "nama": "Entrepreneurship",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST162",
+   "nama": "Sistem Basis Data (setelah Uts)",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST163",
+   "nama": "Inovasi Pembayaran Digital",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST164",
+   "nama": "Kecerdasan Buatan Lanjut",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST168",
+   "nama": "Big Data dan Data Mining",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST170",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST171",
+   "nama": "Video dan Broadcasting",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST173",
+   "nama": "Media Interaktif",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST174",
+   "nama": "Teknologi Jaringan Nirkabel (setelah Uts)",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST179",
+   "nama": "Digipreneurship",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "55201"
+  },
+  {
+   "kode": "TI002",
+   "nama": "Bahasa Inggris 1",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI006",
+   "nama": "Fotografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI009",
+   "nama": "Menggambar Dasar",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI011",
+   "nama": "Ekonomi Kreatif",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI017",
+   "nama": "Animasi Dasar",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI019",
+   "nama": "Sinematografi dan Penyutradaraan",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI020",
+   "nama": "Manajemen Basis Data",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI022",
+   "nama": "Multimedia",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI024",
+   "nama": "Bahasa Inggris III",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI037",
+   "nama": "Pengenalan Teknologi Game",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI038",
+   "nama": "Bahasa Inggris IV",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI041",
+   "nama": "Bahasa Indonesia",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI042",
+   "nama": "E-Business",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI043",
+   "nama": "Metodologi Penelitian",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI056",
+   "nama": "Pengenalan Teknologi Informasi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI057",
+   "nama": "Kewarganegaraan",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI060",
+   "nama": "Animasi 2d",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI063",
+   "nama": "Manajemen Strategik",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI071",
+   "nama": "Bahasa Jepang",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI082",
+   "nama": "Algoritma Komputasi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI087",
+   "nama": "Statistika",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI092",
+   "nama": "3d Simulator",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI093",
+   "nama": "2d Motion Graphic",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI095",
+   "nama": "Kelas Acting",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI101",
+   "nama": "Pemrograman Game",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI103",
+   "nama": "UI UX",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI104",
+   "nama": "Animasi 3d",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI105",
+   "nama": "Concept ART & Digital Painting",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI109",
+   "nama": "Interaksi Manusia dan Komputer",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI110",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI111",
+   "nama": "AR and VR",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI112",
+   "nama": "Audio Lanjut",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI113",
+   "nama": "Visual Effect and Compositing",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI120",
+   "nama": "Bahasa Indoneisa",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "59201"
+  },
+  {
+   "kode": "TK022",
+   "nama": "Jaringan Komputer 2",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK032",
+   "nama": "Kriptografi Lanjut",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK035",
+   "nama": "Cybersecurity Standard & Audit",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK040",
+   "nama": "Ethical Hacking",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK049",
+   "nama": "Analisis Malware & Respon Insiden",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK058",
+   "nama": "IOT untuk Kota Cerdas",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK059",
+   "nama": "Keamanan Dasar & Kriptografi",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK061",
+   "nama": "OS Server & Sistem Admin",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK062",
+   "nama": "Elektronika dan Sistem Digital",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK064",
+   "nama": "Edge Computing",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK067",
+   "nama": "Pemrograman Python Lanjut",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK070",
+   "nama": "Pemrograman Web Lanjut",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK071",
+   "nama": "Pengembangan Aplikasi Seluler Lanjut",
+   "sks": 0,
+   "semester": 7,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK072",
+   "nama": "Komputasi Awan",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK073",
+   "nama": "Kecerdasan Buatan",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK077",
+   "nama": "Big Data",
+   "sks": 0,
+   "semester": 5,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK079",
+   "nama": "Desain Grafis",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK080",
+   "nama": "Kewirausahaan",
+   "sks": 0,
+   "semester": 1,
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK085",
+   "nama": "Metodologi Penelitian Dasar",
+   "sks": 0,
+   "semester": 3,
+   "prodi": "56202"
+  }
+ ],
+ "ruang": [
+  {
+   "kode": "04.02.04",
+   "keterangan": "Gedung 4, lantai 2"
+  },
+  {
+   "kode": "04.02.05",
+   "keterangan": "Gedung 4, lantai 2"
+  },
+  {
+   "kode": "04.03.05",
+   "keterangan": "Gedung 4, lantai 3"
+  },
+  {
+   "kode": "04.03.06",
+   "keterangan": "Gedung 4, lantai 3"
+  },
+  {
+   "kode": "04.04.04",
+   "keterangan": "Gedung 4, lantai 4"
+  },
+  {
+   "kode": "05.02.08",
+   "keterangan": "Gedung 5, lantai 2"
+  },
+  {
+   "kode": "05.03.08",
+   "keterangan": "Gedung 5, lantai 3"
+  },
+  {
+   "kode": "05.04.08",
+   "keterangan": "Gedung 5, lantai 4"
+  },
+  {
+   "kode": "07.01.04",
+   "keterangan": "Gedung 7, lantai 1"
+  },
+  {
+   "kode": "L 2.2.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.3.3",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.4.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.4.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.4.3",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.4.4",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 2.4.5",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 6.2.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.3.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.3.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.4.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.4.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.4.3",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.5.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.5.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.5.3",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.6.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "L 7.6.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "S 2.3.2",
+   "keterangan": ""
+  },
+  {
+   "kode": "S 4.4.1",
+   "keterangan": ""
+  },
+  {
+   "kode": "VL.01",
+   "keterangan": ""
+  },
+  {
+   "kode": "VL.02",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.01",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.02",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.03",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.04",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.05",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.06",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.07",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.01.08",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.01",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.02",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.03",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.04",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.05",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.06",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.07",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.02.08",
+   "keterangan": ""
+  },
+  {
+   "kode": "VR.05.02",
+   "keterangan": ""
+  }
+ ],
+ "kelas": [
+  {
+   "nama": "20S1IF01-Digipre(ST179)",
+   "prodi": "55201",
+   "semester": 7
+  },
+  {
+   "nama": "20S1IF06-Digipre(ST179)",
+   "prodi": "55201",
+   "semester": 7
+  },
+  {
+   "nama": "20S1TI-KelasAc1(TI095)",
+   "prodi": "59201",
+   "semester": 7
+  },
+  {
+   "nama": "21BCI-Kecerda1(ST164)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21BCI01-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21BCIT-Pemrogr1(TI101)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21BCIT01-ArAndVr(TI111)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21BCIT01-EBusine(TI042)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21BCIT01-Rekayas(TI110)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21D3MI-ProyekM1(DM180)",
+   "prodi": "57401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3MI01-ItProje(DM086)",
+   "prodi": "57401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3MI02-ItProje(DM086)",
+   "prodi": "57401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3TI-BahasaI1(DT130)",
+   "prodi": "55401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3TI-BahasaI2(DT130)",
+   "prodi": "55401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3TI-Komunik2(DT167)",
+   "prodi": "55401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3TI-Manajem1(DT132)",
+   "prodi": "55401",
+   "semester": 5
+  },
+  {
+   "nama": "21D3TI-Manajem2(DT132)",
+   "prodi": "55401",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-BigData4(ST168)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-BigData5(ST168)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Inovasi1(ST163)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Inovasi3(ST163)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Jaringa1(ST127)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Kecerda1(ST164)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Kecerda2(ST164)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Kecerda3(ST164)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-MediaIn1(ST173)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Peranca1(ST101)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Rekayas1(ST170)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Rekayas3(ST170)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-Rekayas6(ST170)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF-VideoDa2(ST171)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF01-BahasaI(ST120)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF01-BigData(ST153)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF01-ECommer(ST108)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF01-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF02-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF02-Kepemim(ST150)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF03-BigData(ST153)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF03-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF04-Kepemim(ST150)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF05-BahasaI(ST120)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF06-ECommer(ST108)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF06-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF06-Kepemim(ST150)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF07-BigData(ST153)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF07-ECommer(ST108)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF07-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF08-BahasaI(ST120)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF09-ECommer(ST108)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF09-Interne(ST154)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF09-MetodeN(ST044)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF10-BigData(ST153)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF10-ECommer(ST108)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1IF10-MetodeN(ST044)",
+   "prodi": "55201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-3DEnvir1(SI166)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-3DEnvir2(SI166)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-SistemR4(SI155)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-TugasPr1(SI136)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-TugasPr1(SI137)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-TugasPr2(SI137)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI-TugasPr3(SI136)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI01-Manajem(SI152)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI01-Rekayas(SI040)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI02-Rekayas(SI040)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI04-Keamana(SI135)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI04-Manajem(SI152)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI04-Rekayas(SI040)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI05-Keamana(SI135)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1SI06-Keamana(SI135)",
+   "prodi": "57201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI01-AudioLa(TI112)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI01-Interak(TI109)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI02-AudioLa(TI112)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI02-BahasaI(TI041)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI02-Manajem(TI063)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI03-ArAndVr(TI111)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI03-AudioLa(TI112)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI03-Interak(TI109)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI03-Manajem(TI063)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI04-EBusine(TI042)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TI04-Metodol(TI043)",
+   "prodi": "59201",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK-Analisi1(TK049)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK-Cyberse2(TK035)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK-IotUntu1(TK058)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK-Kecerda1(TK073)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK-Penilai2(TK033)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK01-Komputa(TK072)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK01-Pemrogr(TK067)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "21S1TK02-Komputa(TK072)",
+   "prodi": "56202",
+   "semester": 5
+  },
+  {
+   "nama": "22BCI01-Interak(ST046)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22BCI01-Multime(ST095)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22BCI01-Organis(ST094)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22BCIS01-BahasaP(SI085)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22BCIT01-BahasaI(TI024)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22BCIT01-Multime(TI022)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-KonsepP2(DM125)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-MobileP1(DM151)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-Multime2(DM164)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-Pascapr1(DM170)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-Pascapr2(DM170)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-Visuali2(DM168)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI-WebProg2(DM152)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI01-BahasaI(DM063)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI01-Peranca(DM099)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI01-SistemO(DM162)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI02-Matemat(DM118)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI02-Pendidi(DM135)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI02-Peranca(DM099)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI03-Matemat(DM118)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI03-Pendidi(DM135)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3MI03-SistemI(DM061)",
+   "prodi": "57401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI-Pengola1(DT094)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI-Peranca2(DT170)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI01-BahasaI(DT090)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI01-Metodol(DT032)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI01-Success(DT098)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI02-Metodol(DT032)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI02-Success(DT098)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI04-Metodol(DT032)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22D3TI04-Success(DT098)",
+   "prodi": "55401",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF01-Matemat(ST023)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF01-Pemrogr(ST122)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF02-Interak(ST046)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF02-Mikroko(ST151)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF02-SistemB(ST162)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF03-BahasaI(ST024)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF03-Multime(ST095)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF03-Organis(ST094)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF03-SistemB(ST162)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF04-Jaringa(ST073)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF05-BahasaI(ST024)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF05-Interak(ST046)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF05-Multime(ST095)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF06-Jaringa(ST073)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF06-Matemat(ST023)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF06-Multime(ST095)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF07-BahasaI(ST024)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF07-Interak(ST046)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF07-Jaringa(ST073)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF08-BahasaI(ST024)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF08-Jaringa(ST073)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF08-Multime(ST095)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF08-Organis(ST094)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF09-Interak(ST046)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF11-Jaringa(ST073)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF11-Mikroko(ST151)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF11-Organis(ST094)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF11-Pemrogr(ST122)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF12-Matemat(ST023)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF12-SistemB(ST162)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF13-Mikroko(ST151)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1IF13-Pemrogr(ST122)",
+   "prodi": "55201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI01-Manajem(SI042)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI02-Pemrogr(SI118)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI03-Success(SI130)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI04-BahasaP(SI085)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI04-Manajem(SI132)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI04-Multime(SI028)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI04-Pemrogr(SI118)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI04-SistemM(SI167)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI05-Manajem(SI132)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI05-SistemO(SI120)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI06-BahasaP(SI085)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI06-Manajem(SI042)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI06-SistemO(SI120)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI07-Manajem(SI042)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1SI07-Multime(SI028)",
+   "prodi": "57201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI01-Animasi(TI060)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI01-BahasaI(TI024)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI01-Pengena(TI037)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI02-Manajem(TI020)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI02-Multime(TI022)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI03-Animasi(TI060)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI03-Animasi(TI104)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI03-Pengena(TI037)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI03-UiUx(TI103)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI04-Animasi(TI104)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI04-Sinemat(TI019)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI05-BahasaI(TI024)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TI05-UiUx(TI103)",
+   "prodi": "59201",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK-Elektro1(TK062)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK01-BahasaI(TK014)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK01-Jaringa(TK022)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK02-BahasaI(TK014)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK02-Jaringa(TK022)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK02-Metodol(TK085)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK02-Pemrogr(TK021)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK03-Metodol(TK085)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK03-Pemrogr(TK017)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "22S1TK03-Pemrogr(TK021)",
+   "prodi": "56202",
+   "semester": 3
+  },
+  {
+   "nama": "23BCI01-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCI01-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCI01-Pendidi(ST002)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIS01-LogikaD(SI133)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIS01-Matemat(SI065)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIS01-Technop(SI134)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIT01-Algorit(TI082)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIT01-BahasaI(TI002)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIT01-Ekonomi(TI011)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIT01-Menggam(TI009)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23BCIT01-Pengena(TI056)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23D3MI01-Algorit(DM127)",
+   "prodi": "57401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3MI02-Fotogra(DM113)",
+   "prodi": "57401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI01-Ekonomi(DT096)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI02-Algorit(DT057)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI02-Ekonomi(DT096)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI02-Fotogra(DT097)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI02-SistemO(DT019)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI03-BahasaI(DT008)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI03-Fotogra(DT097)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23D3TI03-Organis(DT187)",
+   "prodi": "55401",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF01-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF01-LogikaI(ST081)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF02-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF02-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF03-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF04-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF04-Pendidi(ST002)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF04-Pengant(ST139)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF05-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF05-BahasaI(ST008)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF06-Fotogra(ST138)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF06-Kalkulu(ST137)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF06-Pendidi(ST001)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF06-Pendidi(ST002)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF06-Pengant(ST139)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF07-BahasaI(ST008)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF07-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF07-LogikaI(ST081)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF07-Pengant(ST139)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF08-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF08-Kalkulu(ST137)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF08-Pendidi(ST002)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-Algorit(ST068)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-BahasaI(ST008)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-Entrepr(ST161)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-Fotogra(ST138)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-Kalkulu(ST137)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-LogikaI(ST081)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1IF09-Pengant(ST139)",
+   "prodi": "55201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI01-Pendidi(SI003)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI02-BahasaI(SI088)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI02-Technop(SI134)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI05-Fotogra(SI113)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI05-Pengant(SI061)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI06-LogikaD(SI133)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI06-Pendidi(SI002)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1SI06-Pengant(SI061)",
+   "prodi": "57201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI01-Algorit(TI082)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI01-Ekonomi(TI011)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI01-Menggam(TI009)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI02-Algorit(TI082)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI02-Animasi(TI017)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI02-Ekonomi(TI011)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI02-Menggam(TI009)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI03-Algorit(TI082)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI03-Ekonomi(TI011)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI03-Menggam(TI009)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TI03-Pengena(TI056)",
+   "prodi": "59201",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TK01-Instala(TK007)",
+   "prodi": "56202",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TK01-Pendidi(TK013)",
+   "prodi": "56202",
+   "semester": 1
+  },
+  {
+   "nama": "23S1TK02-Kewirau(TK080)",
+   "prodi": "56202",
+   "semester": 1
+  },
+  {
+   "nama": "TK-5A",
+   "prodi": "56202",
+   "semester": 5
+  }
+ ],
+ "jadwal": [
+  {
+   "matakuliah": "DT008",
+   "kelas": "23D3TI03-BahasaI(DT008)",
+   "jenis": "T",
+   "dosen": "ika.destina.puspita",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 2.4.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT187",
+   "kelas": "23D3TI03-Organis(DT187)",
+   "jenis": "P",
+   "dosen": "toto.indriyatmoko",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "04.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT019",
+   "kelas": "23D3TI02-SistemO(DT019)",
+   "jenis": "P",
+   "dosen": "nila.feby.puspitasari",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT167",
+   "kelas": "21D3TI-Komunik2(DT167)",
+   "jenis": "T",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "L 7.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT170",
+   "kelas": "22D3TI-Peranca2(DT170)",
+   "jenis": "T",
+   "dosen": "firman.asharudin",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "04.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT094",
+   "kelas": "22D3TI-Pengola1(DT094)",
+   "jenis": "T",
+   "dosen": "kusnawi",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT057",
+   "kelas": "23D3TI02-Algorit(DT057)",
+   "jenis": "T",
+   "dosen": "ainul.yaqin",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT098",
+   "kelas": "22D3TI04-Success(DT098)",
+   "jenis": "T",
+   "dosen": "moch.farid.fauzi",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT032",
+   "kelas": "22D3TI02-Metodol(DT032)",
+   "jenis": "T",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "06.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT130",
+   "kelas": "21D3TI-BahasaI1(DT130)",
+   "jenis": "T",
+   "dosen": "ika.destina.puspita",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT032",
+   "kelas": "22D3TI04-Metodol(DT032)",
+   "jenis": "T",
+   "dosen": "nila.feby.puspitasari",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "05.04.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT032",
+   "kelas": "22D3TI01-Metodol(DT032)",
+   "jenis": "T",
+   "dosen": "ainul.yaqin",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "VR.05.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT130",
+   "kelas": "21D3TI-BahasaI2(DT130)",
+   "jenis": "T",
+   "dosen": "ika.destina.puspita",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "VR.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT096",
+   "kelas": "23D3TI02-Ekonomi(DT096)",
+   "jenis": "T",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "05.03.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT094",
+   "kelas": "22D3TI-Pengola1(DT094)",
+   "jenis": "P",
+   "dosen": "kusnawi",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "S 4.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT090",
+   "kelas": "22D3TI01-BahasaI(DT090)",
+   "jenis": "T",
+   "dosen": "ikmah",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "05.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT096",
+   "kelas": "23D3TI01-Ekonomi(DT096)",
+   "jenis": "T",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "04.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT019",
+   "kelas": "23D3TI02-SistemO(DT019)",
+   "jenis": "T",
+   "dosen": "nila.feby.puspitasari",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT132",
+   "kelas": "21D3TI-Manajem2(DT132)",
+   "jenis": "T",
+   "dosen": "eko.tri.anggono",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.04.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT097",
+   "kelas": "23D3TI02-Fotogra(DT097)",
+   "jenis": "T",
+   "dosen": "yogi.piskonata",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "L 2.3.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT132",
+   "kelas": "21D3TI-Manajem1(DT132)",
+   "jenis": "T",
+   "dosen": "eko.tri.anggono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "04.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT098",
+   "kelas": "22D3TI02-Success(DT098)",
+   "jenis": "T",
+   "dosen": "moch.farid.fauzi",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "L 7.5.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT057",
+   "kelas": "23D3TI02-Algorit(DT057)",
+   "jenis": "P",
+   "dosen": "hastari.utama",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "04.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT097",
+   "kelas": "23D3TI03-Fotogra(DT097)",
+   "jenis": "T",
+   "dosen": "yogi.piskonata",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "04.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT098",
+   "kelas": "22D3TI01-Success(DT098)",
+   "jenis": "T",
+   "dosen": "moch.farid.fauzi",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "07.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DT170",
+   "kelas": "22D3TI-Peranca2(DT170)",
+   "jenis": "P",
+   "dosen": "firman.asharudin",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK058",
+   "kelas": "21S1TK-IotUntu1(TK058)",
+   "jenis": "T",
+   "dosen": "jeki.kuswanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK022",
+   "kelas": "22S1TK01-Jaringa(TK022)",
+   "jenis": "P",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "04.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK013",
+   "kelas": "23S1TK01-Pendidi(TK013)",
+   "jenis": "T",
+   "dosen": "junaidi",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 7.6.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK049",
+   "kelas": "21S1TK-Analisi1(TK049)",
+   "jenis": "T",
+   "dosen": "joko.dwi.santoso",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK062",
+   "kelas": "22S1TK-Elektro1(TK062)",
+   "jenis": "T",
+   "dosen": "eko.pramono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "L 7.6.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK014",
+   "kelas": "22S1TK02-BahasaI(TK014)",
+   "jenis": "T",
+   "dosen": "efrat.tegris",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK007",
+   "kelas": "23S1TK01-Instala(TK007)",
+   "jenis": "P",
+   "dosen": "jeki.kuswanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.03.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK022",
+   "kelas": "22S1TK02-Jaringa(TK022)",
+   "jenis": "T",
+   "dosen": "banu.santoso",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "04.04.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK033",
+   "kelas": "21S1TK-Penilai2(TK033)",
+   "jenis": "T",
+   "dosen": "alva.hendi.muhammad",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "04.03.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK022",
+   "kelas": "22S1TK01-Jaringa(TK022)",
+   "jenis": "T",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "VR.01.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK080",
+   "kelas": "23S1TK02-Kewirau(TK080)",
+   "jenis": "T",
+   "dosen": "joko.dwi.santoso",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK067",
+   "kelas": "21S1TK01-Pemrogr(TK067)",
+   "jenis": "P",
+   "dosen": "muhammad.koprawi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "06.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK021",
+   "kelas": "22S1TK02-Pemrogr(TK021)",
+   "jenis": "P",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "firman.asharudin",
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "04.04.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK072",
+   "kelas": "21S1TK01-Komputa(TK072)",
+   "jenis": "P",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK021",
+   "kelas": "22S1TK03-Pemrogr(TK021)",
+   "jenis": "P",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "firman.asharudin",
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "L 7.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK062",
+   "kelas": "22S1TK-Elektro1(TK062)",
+   "jenis": "P",
+   "dosen": "eko.pramono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "VR.01.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK072",
+   "kelas": "21S1TK02-Komputa(TK072)",
+   "jenis": "P",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "05.04.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK085",
+   "kelas": "22S1TK02-Metodol(TK085)",
+   "jenis": "T",
+   "dosen": "tonny.hidayat",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "L 7.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK017",
+   "kelas": "22S1TK03-Pemrogr(TK017)",
+   "jenis": "P",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "krisna.widatama",
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK022",
+   "kelas": "22S1TK02-Jaringa(TK022)",
+   "jenis": "P",
+   "dosen": "banu.santoso",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK067",
+   "kelas": "21S1TK01-Pemrogr(TK067)",
+   "jenis": "T",
+   "dosen": "muhammad.koprawi",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "06.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK021",
+   "kelas": "22S1TK03-Pemrogr(TK021)",
+   "jenis": "T",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "firman.asharudin",
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK072",
+   "kelas": "21S1TK02-Komputa(TK072)",
+   "jenis": "T",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "05.02.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK017",
+   "kelas": "22S1TK03-Pemrogr(TK017)",
+   "jenis": "T",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "krisna.widatama",
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK058",
+   "kelas": "21S1TK-IotUntu1(TK058)",
+   "jenis": "P",
+   "dosen": "jeki.kuswanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 2.4.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK014",
+   "kelas": "22S1TK01-BahasaI(TK014)",
+   "jenis": "T",
+   "dosen": "efrat.tegris",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "VR.05.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK073",
+   "kelas": "21S1TK-Kecerda1(TK073)",
+   "jenis": "P",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "05.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK021",
+   "kelas": "22S1TK02-Pemrogr(TK021)",
+   "jenis": "T",
+   "dosen": "anggit.ferdita.nugraha",
+   "pengganti": "firman.asharudin",
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "L 2.4.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK035",
+   "kelas": "21S1TK-Cyberse2(TK035)",
+   "jenis": "T",
+   "dosen": "m.rudyanto.arief",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK072",
+   "kelas": "21S1TK01-Komputa(TK072)",
+   "jenis": "T",
+   "dosen": "senie.destya",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "05.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK085",
+   "kelas": "22S1TK03-Metodol(TK085)",
+   "jenis": "T",
+   "dosen": "tonny.hidayat",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "05.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23S1IF09-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "irma.suwarning.d",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "07.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF09-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "bambang.pilu.hartato",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF11-Jaringa(ST073)",
+   "jenis": "T",
+   "dosen": "ahmad.sadi",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "07.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF08-Jaringa(ST073)",
+   "jenis": "T",
+   "dosen": "fauzia.anis.sekarningrum",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "05.04.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF01-Pemrogr(ST122)",
+   "jenis": "T",
+   "dosen": "yudha.riwanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "05.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF03-SistemB(ST162)",
+   "jenis": "P",
+   "dosen": "ade.pujianto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "05.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF03-SistemB(ST162)",
+   "jenis": "T",
+   "dosen": "ade.pujianto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF09-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "abd.mizwar.a.rahim",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST120",
+   "kelas": "21S1IF01-BahasaI(ST120)",
+   "jenis": "T",
+   "dosen": "sharazita.dyah.anggita",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST023",
+   "kelas": "22S1IF06-Matemat(ST023)",
+   "jenis": "T",
+   "dosen": "kumara.ari.yuana",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "04.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST095",
+   "kelas": "22BCI01-Multime(ST095)",
+   "jenis": "P",
+   "dosen": "dhani.ariatmanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.03.07",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST094",
+   "kelas": "22S1IF03-Organis(ST094)",
+   "jenis": "T",
+   "dosen": "yudi.sutanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 7.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST094",
+   "kelas": "22S1IF08-Organis(ST094)",
+   "jenis": "T",
+   "dosen": "nafiatun.sholihah",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "L 2.4.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST001",
+   "kelas": "23S1IF06-Pendidi(ST001)",
+   "jenis": "T",
+   "dosen": "junaidi",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "05.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas1(ST170)",
+   "jenis": "T",
+   "dosen": "mulia.sulistiyono",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "05.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF07-Jaringa(ST073)",
+   "jenis": "T",
+   "dosen": "lukman",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST044",
+   "kelas": "21S1IF10-MetodeN(ST044)",
+   "jenis": "T",
+   "dosen": "dwi.nurani",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "04.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF02-SistemB(ST162)",
+   "jenis": "P",
+   "dosen": "novi.prisma.yunita",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "07.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF02-SistemB(ST162)",
+   "jenis": "T",
+   "dosen": "novi.prisma.yunita",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST120",
+   "kelas": "21S1IF05-BahasaI(ST120)",
+   "jenis": "T",
+   "dosen": "ikmah",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST008",
+   "kelas": "23S1IF05-BahasaI(ST008)",
+   "jenis": "T",
+   "dosen": "netci.hesvindrati",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "05.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST046",
+   "kelas": "22S1IF07-Interak(ST046)",
+   "jenis": "T",
+   "dosen": "tri.susanto",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "05.02.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST095",
+   "kelas": "22S1IF06-Multime(ST095)",
+   "jenis": "P",
+   "dosen": "bernadhed",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas3(ST170)",
+   "jenis": "T",
+   "dosen": "mulia.sulistiyono",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "05.04.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST179",
+   "kelas": "20S1IF06-Digipre(ST179)",
+   "jenis": "T",
+   "dosen": "eko.rahmat.slamet.hidayat.saputra",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST046",
+   "kelas": "22S1IF09-Interak(ST046)",
+   "jenis": "T",
+   "dosen": "tri.susanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "VR.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF06-Jaringa(ST073)",
+   "jenis": "T",
+   "dosen": "lukman",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST164",
+   "kelas": "21S1IF-Kecerda3(ST164)",
+   "jenis": "T",
+   "dosen": "ainul.yaqin",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF03-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "majid.rahardi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "VR.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST120",
+   "kelas": "21S1IF08-BahasaI(ST120)",
+   "jenis": "T",
+   "dosen": "junaidi",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 7.6.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST153",
+   "kelas": "21S1IF01-BigData(ST153)",
+   "jenis": "P",
+   "dosen": "muhammad.ainul.fikri",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23S1IF07-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "irma.suwarning.d",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 7.5.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF11-Jaringa(ST073)",
+   "jenis": "P",
+   "dosen": "ahmad.sadi",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "04.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST137",
+   "kelas": "23S1IF06-Kalkulu(ST137)",
+   "jenis": "T",
+   "dosen": "muhammad.tofa.nurcholis",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "VR.01.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST164",
+   "kelas": "21S1IF-Kecerda1(ST164)",
+   "jenis": "T",
+   "dosen": "i.made.artha.agastya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "VR.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF13-Pemrogr(ST122)",
+   "jenis": "T",
+   "dosen": "ajie.kusuma.wardhana",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST163",
+   "kelas": "21S1IF-Inovasi3(ST163)",
+   "jenis": "T",
+   "dosen": "enda.putri.atika",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST044",
+   "kelas": "21S1IF09-MetodeN(ST044)",
+   "jenis": "T",
+   "dosen": "dwi.nurani",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "VR.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST002",
+   "kelas": "23S1IF08-Pendidi(ST002)",
+   "jenis": "T",
+   "dosen": "kalis.purwanto",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST168",
+   "kelas": "21S1IF-BigData5(ST168)",
+   "jenis": "T",
+   "dosen": "kusnawi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "05.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23BCI01-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "nuri.cahyono",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "05.02.07",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST046",
+   "kelas": "22S1IF02-Interak(ST046)",
+   "jenis": "T",
+   "dosen": "rifda.faticha.alfa.aziza",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "L 7.4.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST137",
+   "kelas": "23S1IF09-Kalkulu(ST137)",
+   "jenis": "T",
+   "dosen": "muhammad.tofa.nurcholis",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF13-Mikroko(ST151)",
+   "jenis": "T",
+   "dosen": "ahmad.ridwan",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "04.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST095",
+   "kelas": "22S1IF03-Multime(ST095)",
+   "jenis": "P",
+   "dosen": "raditya.wardhana",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF11-Pemrogr(ST122)",
+   "jenis": "T",
+   "dosen": "kamarudin",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "VR.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF01-Pemrogr(ST122)",
+   "jenis": "P",
+   "dosen": "yudha.riwanto",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "VR.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF12-SistemB(ST162)",
+   "jenis": "T",
+   "dosen": "anggit.dwi.hartanto",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST162",
+   "kelas": "22S1IF12-SistemB(ST162)",
+   "jenis": "P",
+   "dosen": "anggit.dwi.hartanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "07.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF05-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "majid.rahardi",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "L 2.4.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST153",
+   "kelas": "21S1IF10-BigData(ST153)",
+   "jenis": "P",
+   "dosen": "irwan.oyong",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "L 7.5.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF04-Jaringa(ST073)",
+   "jenis": "T",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST002",
+   "kelas": "23S1IF04-Pendidi(ST002)",
+   "jenis": "T",
+   "dosen": "edy.musoffa",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "07.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST139",
+   "kelas": "23S1IF09-Pengant(ST139)",
+   "jenis": "T",
+   "dosen": "fauzia.anis.sekarningrum",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST168",
+   "kelas": "21S1IF-BigData4(ST168)",
+   "jenis": "T",
+   "dosen": "abd.mizwar.a.rahim",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST138",
+   "kelas": "23S1IF09-Fotogra(ST138)",
+   "jenis": "T",
+   "dosen": "amirudin.khorul.huda",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "07.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST163",
+   "kelas": "21S1IF-Inovasi1(ST163)",
+   "jenis": "T",
+   "dosen": "inggrid.yanuar.risca.pratiwi",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "07.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF01-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "arifiyanto.hadinegoro",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "L 2.4.5",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF07-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "bambang.pilu.hartato",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "05.02.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF08-Jaringa(ST073)",
+   "jenis": "P",
+   "dosen": "fauzia.anis.sekarningrum",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "07.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF02-Mikroko(ST151)",
+   "jenis": "P",
+   "dosen": "agit.amrullah",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST101",
+   "kelas": "21S1IF-Peranca1(ST101)",
+   "jenis": "T",
+   "dosen": "agus.purwanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "VR.01.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF09-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "abd.mizwar.a.rahim",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST108",
+   "kelas": "21S1IF01-ECommer(ST108)",
+   "jenis": "T",
+   "dosen": "ferian.fauzi.abdulloh",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "L 7.3.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23S1IF02-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "nuri.cahyono",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VR.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF02-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "arifiyanto.hadinegoro",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "07.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST137",
+   "kelas": "23S1IF08-Kalkulu(ST137)",
+   "jenis": "T",
+   "dosen": "muhammad.tofa.nurcholis",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "05.04.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST150",
+   "kelas": "21S1IF04-Kepemim(ST150)",
+   "jenis": "T",
+   "dosen": "mei.p.kurniawan",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "04.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST173",
+   "kelas": "21S1IF-MediaIn1(ST173)",
+   "jenis": "P",
+   "dosen": "bayu.setiaji",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST002",
+   "kelas": "23BCI01-Pendidi(ST002)",
+   "jenis": "T",
+   "dosen": "yana.hendriana",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "VR.01.05",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST139",
+   "kelas": "23S1IF07-Pengant(ST139)",
+   "jenis": "T",
+   "dosen": "fauzia.anis.sekarningrum",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "05.04.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST139",
+   "kelas": "23S1IF04-Pengant(ST139)",
+   "jenis": "T",
+   "dosen": "agung.pambudi",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "VR.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF03-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "arifiyanto.hadinegoro",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "05.03.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST081",
+   "kelas": "23S1IF09-LogikaI(ST081)",
+   "jenis": "T",
+   "dosen": "heri.sismoro",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "05.04.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST101",
+   "kelas": "21S1IF-Peranca1(ST101)",
+   "jenis": "P",
+   "dosen": "agus.purwanto",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST024",
+   "kelas": "22S1IF03-BahasaI(ST024)",
+   "jenis": "T",
+   "dosen": "hermenegildus.agus.wibowo",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "05.02.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST127",
+   "kelas": "21S1IF-Jaringa1(ST127)",
+   "jenis": "T",
+   "dosen": "tristanto.ari.aji",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "06.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST150",
+   "kelas": "21S1IF06-Kepemim(ST150)",
+   "jenis": "T",
+   "dosen": "achmad.fauzi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "VR.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST150",
+   "kelas": "21S1IF02-Kepemim(ST150)",
+   "jenis": "T",
+   "dosen": "mei.p.kurniawan",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "L 7.3.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST081",
+   "kelas": "23S1IF01-LogikaI(ST081)",
+   "jenis": "T",
+   "dosen": "nafiatun.sholihah",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "05.02.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST044",
+   "kelas": "21S1IF09-MetodeN(ST044)",
+   "jenis": "P",
+   "dosen": "dwi.nurani",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "06.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST094",
+   "kelas": "22S1IF11-Organis(ST094)",
+   "jenis": "T",
+   "dosen": "asro.nasiri",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas3(ST170)",
+   "jenis": "T",
+   "dosen": "mulia.sulistiyono",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "07.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF01-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "theopilus.bayu.sasongko",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "05.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST024",
+   "kelas": "22S1IF05-BahasaI(ST024)",
+   "jenis": "T",
+   "dosen": "hermenegildus.agus.wibowo",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST164",
+   "kelas": "21BCI-Kecerda1(ST164)",
+   "jenis": "T",
+   "dosen": "arif.akbarul.huda",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "L 7.5.3",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST044",
+   "kelas": "21S1IF10-MetodeN(ST044)",
+   "jenis": "P",
+   "dosen": "dwi.nurani",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST095",
+   "kelas": "22S1IF08-Multime(ST095)",
+   "jenis": "P",
+   "dosen": "bernadhed",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "L 7.4.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas1(ST170)",
+   "jenis": "T",
+   "dosen": "mulia.sulistiyono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF02-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "theopilus.bayu.sasongko",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "05.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST168",
+   "kelas": "21S1IF-BigData4(ST168)",
+   "jenis": "P",
+   "dosen": "abd.mizwar.a.rahim",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "04.03.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF11-Mikroko(ST151)",
+   "jenis": "P",
+   "dosen": "uyock.anggoro.saputro",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "VR.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST171",
+   "kelas": "21S1IF-VideoDa2(ST171)",
+   "jenis": "T",
+   "dosen": "ibnu.hadi.purwanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "04.04.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF02-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "theopilus.bayu.sasongko",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.04.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST153",
+   "kelas": "21S1IF03-BigData(ST153)",
+   "jenis": "P",
+   "dosen": "muhammad.ainul.fikri",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "04.04.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST164",
+   "kelas": "21S1IF-Kecerda2(ST164)",
+   "jenis": "T",
+   "dosen": "arif.akbarul.huda",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "S 2.3.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF13-Mikroko(ST151)",
+   "jenis": "P",
+   "dosen": "ahmad.ridwan",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF11-Mikroko(ST151)",
+   "jenis": "T",
+   "dosen": "uyock.anggoro.saputro",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "07.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST151",
+   "kelas": "22S1IF02-Mikroko(ST151)",
+   "jenis": "T",
+   "dosen": "agit.amrullah",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "05.03.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF01-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "theopilus.bayu.sasongko",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23BCI01-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "ferian.fauzi.abdulloh",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 7.5.1",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST024",
+   "kelas": "22S1IF07-BahasaI(ST024)",
+   "jenis": "T",
+   "dosen": "marita.nurharjanti",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST108",
+   "kelas": "21S1IF10-ECommer(ST108)",
+   "jenis": "T",
+   "dosen": "mujiyanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "06.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST046",
+   "kelas": "22BCI01-Interak(ST046)",
+   "jenis": "T",
+   "dosen": "rifda.faticha.alfa.aziza",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.04.04",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST081",
+   "kelas": "23S1IF07-LogikaI(ST081)",
+   "jenis": "T",
+   "dosen": "heri.sismoro",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "VR.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST095",
+   "kelas": "22S1IF05-Multime(ST095)",
+   "jenis": "P",
+   "dosen": "raditya.wardhana",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "VR.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas6(ST170)",
+   "jenis": "T",
+   "dosen": "emigawaty",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST171",
+   "kelas": "21S1IF-VideoDa2(ST171)",
+   "jenis": "P",
+   "dosen": "ibnu.hadi.purwanto",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF03-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "majid.rahardi",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST168",
+   "kelas": "21S1IF-BigData5(ST168)",
+   "jenis": "P",
+   "dosen": "kusnawi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "04.04.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST108",
+   "kelas": "21S1IF06-ECommer(ST108)",
+   "jenis": "T",
+   "dosen": "m.rudyanto.arief",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "VR.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23S1IF04-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "nuri.cahyono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "05.02.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF04-Jaringa(ST073)",
+   "jenis": "P",
+   "dosen": "ria.andriani",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF11-Pemrogr(ST122)",
+   "jenis": "P",
+   "dosen": "kamarudin",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST008",
+   "kelas": "23S1IF07-BahasaI(ST008)",
+   "jenis": "T",
+   "dosen": "netci.hesvindrati",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 2.3.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST046",
+   "kelas": "22S1IF05-Interak(ST046)",
+   "jenis": "T",
+   "dosen": "rifda.faticha.alfa.aziza",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST127",
+   "kelas": "21S1IF-Jaringa1(ST127)",
+   "jenis": "P",
+   "dosen": "tristanto.ari.aji",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "L 7.5.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST023",
+   "kelas": "22S1IF01-Matemat(ST023)",
+   "jenis": "T",
+   "dosen": "ferry.wahyu.wibowo",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "04.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST139",
+   "kelas": "23S1IF06-Pengant(ST139)",
+   "jenis": "T",
+   "dosen": "subektiningsih",
+   "pengganti": "hanif.al.fatta",
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST170",
+   "kelas": "21S1IF-Rekayas6(ST170)",
+   "jenis": "T",
+   "dosen": "emigawaty",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "VR.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23S1IF05-Algorit(ST068)",
+   "jenis": "P",
+   "dosen": "majid.rahardi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST108",
+   "kelas": "21S1IF07-ECommer(ST108)",
+   "jenis": "T",
+   "dosen": "mujiyanto",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "05.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST002",
+   "kelas": "23S1IF06-Pendidi(ST002)",
+   "jenis": "T",
+   "dosen": "edy.musoffa",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "05.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST161",
+   "kelas": "23S1IF08-Entrepr(ST161)",
+   "jenis": "T",
+   "dosen": "irma.suwarning.d",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST138",
+   "kelas": "23S1IF06-Fotogra(ST138)",
+   "jenis": "T",
+   "dosen": "subektiningsih",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "L 7.3.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF06-Jaringa(ST073)",
+   "jenis": "P",
+   "dosen": "lukman",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST122",
+   "kelas": "22S1IF13-Pemrogr(ST122)",
+   "jenis": "P",
+   "dosen": "ajie.kusuma.wardhana",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST073",
+   "kelas": "22S1IF07-Jaringa(ST073)",
+   "jenis": "P",
+   "dosen": "lukman",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "06.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST023",
+   "kelas": "22S1IF12-Matemat(ST023)",
+   "jenis": "T",
+   "dosen": "dina.maulina",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "VR.01.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST068",
+   "kelas": "23BCI01-Algorit(ST068)",
+   "jenis": "T",
+   "dosen": "ferian.fauzi.abdulloh",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "05.04.02",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST024",
+   "kelas": "22S1IF08-BahasaI(ST024)",
+   "jenis": "T",
+   "dosen": "marita.nurharjanti",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21S1IF06-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "arifiyanto.hadinegoro",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST154",
+   "kelas": "21BCI01-Interne(ST154)",
+   "jenis": "T",
+   "dosen": "bambang.pilu.hartato",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.03.01",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST094",
+   "kelas": "22BCI01-Organis(ST094)",
+   "jenis": "T",
+   "dosen": "nafiatun.sholihah",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "05.03.08",
+   "catatan": "Program: Bachelor Informatics"
+  },
+  {
+   "matakuliah": "ST008",
+   "kelas": "23S1IF09-BahasaI(ST008)",
+   "jenis": "T",
+   "dosen": "netci.hesvindrati",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "04.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST153",
+   "kelas": "21S1IF07-BigData(ST153)",
+   "jenis": "P",
+   "dosen": "ajie.kusuma.wardhana",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "VR.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST179",
+   "kelas": "20S1IF01-Digipre(ST179)",
+   "jenis": "T",
+   "dosen": "arif.akbarul.huda",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "07.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST108",
+   "kelas": "21S1IF09-ECommer(ST108)",
+   "jenis": "T",
+   "dosen": "mujiyanto",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "VR.02.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "ST173",
+   "kelas": "21S1IF-MediaIn1(ST173)",
+   "jenis": "T",
+   "dosen": "bayu.setiaji",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM099",
+   "kelas": "22D3MI01-Peranca(DM099)",
+   "jenis": "T",
+   "dosen": "supriatin",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM099",
+   "kelas": "22D3MI02-Peranca(DM099)",
+   "jenis": "T",
+   "dosen": "supriatin",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "VR.01.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM152",
+   "kelas": "22D3MI-WebProg2(DM152)",
+   "jenis": "T",
+   "dosen": "m.nuraminudin",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM164",
+   "kelas": "22D3MI-Multime2(DM164)",
+   "jenis": "T",
+   "dosen": "tonny.hidayat",
+   "pengganti": "muzakki.ahmad",
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "S 2.3.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM170",
+   "kelas": "22D3MI-Pascapr1(DM170)",
+   "jenis": "P",
+   "dosen": "imam.ainudin.pirmansah",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "L 7.5.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM135",
+   "kelas": "22D3MI02-Pendidi(DM135)",
+   "jenis": "T",
+   "dosen": "eko.tri.anggono",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 7.3.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM127",
+   "kelas": "23D3MI01-Algorit(DM127)",
+   "jenis": "P",
+   "dosen": "yuli.astuti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "05.03.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM151",
+   "kelas": "22D3MI-MobileP1(DM151)",
+   "jenis": "P",
+   "dosen": "eko.rahmat.slamet.hidayat.saputra",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM162",
+   "kelas": "22D3MI01-SistemO(DM162)",
+   "jenis": "P",
+   "dosen": "surya.tri.atmaja.ramadhani",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM118",
+   "kelas": "22D3MI03-Matemat(DM118)",
+   "jenis": "T",
+   "dosen": "yoga.pristyanto",
+   "pengganti": "heri.sismoro",
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "07.01.02",
+   "catatan": "Dosen lain: Dina Maulina, M.Kom"
+  },
+  {
+   "matakuliah": "DM170",
+   "kelas": "22D3MI-Pascapr2(DM170)",
+   "jenis": "P",
+   "dosen": "imam.ainudin.pirmansah",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "05.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM118",
+   "kelas": "22D3MI02-Matemat(DM118)",
+   "jenis": "T",
+   "dosen": "yoga.pristyanto",
+   "pengganti": "heri.sismoro",
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "04.03.05",
+   "catatan": "Dosen lain: Dina Maulina, M.Kom"
+  },
+  {
+   "matakuliah": "DM180",
+   "kelas": "21D3MI-ProyekM1(DM180)",
+   "jenis": "P",
+   "dosen": "ika.asti.astuti",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM168",
+   "kelas": "22D3MI-Visuali2(DM168)",
+   "jenis": "P",
+   "dosen": "melany.mustika.dewi",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "04.03.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM164",
+   "kelas": "22D3MI-Multime2(DM164)",
+   "jenis": "P",
+   "dosen": "muzakki.ahmad",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 2.4.4",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM099",
+   "kelas": "22D3MI01-Peranca(DM099)",
+   "jenis": "P",
+   "dosen": "supriatin",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "05.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM099",
+   "kelas": "22D3MI02-Peranca(DM099)",
+   "jenis": "P",
+   "dosen": "supriatin",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM061",
+   "kelas": "22D3MI03-SistemI(DM061)",
+   "jenis": "T",
+   "dosen": "sri.ngudi.wahyuni",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM127",
+   "kelas": "23D3MI01-Algorit(DM127)",
+   "jenis": "T",
+   "dosen": "hanif.al.fatta",
+   "pengganti": "yuli.astuti",
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM063",
+   "kelas": "22D3MI01-BahasaI(DM063)",
+   "jenis": "T",
+   "dosen": "lilis.dwi.farida",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "VR.01.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM086",
+   "kelas": "21D3MI01-ItProje(DM086)",
+   "jenis": "T",
+   "dosen": "dewi.anisa.istiqomah",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM086",
+   "kelas": "21D3MI02-ItProje(DM086)",
+   "jenis": "T",
+   "dosen": "akhmad.dahlan",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM125",
+   "kelas": "22D3MI-KonsepP2(DM125)",
+   "jenis": "T",
+   "dosen": "imam.ainudin.pirmansah",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM113",
+   "kelas": "23D3MI02-Fotogra(DM113)",
+   "jenis": "T",
+   "dosen": "pramudhita.ferdiansyah",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 2.4.4",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM152",
+   "kelas": "22D3MI-WebProg2(DM152)",
+   "jenis": "P",
+   "dosen": "m.nuraminudin",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "L 2.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM151",
+   "kelas": "22D3MI-MobileP1(DM151)",
+   "jenis": "T",
+   "dosen": "eko.rahmat.slamet.hidayat.saputra",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "DM135",
+   "kelas": "22D3MI03-Pendidi(DM135)",
+   "jenis": "T",
+   "dosen": "eko.tri.anggono",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "05.03.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI135",
+   "kelas": "21S1SI06-Keamana(SI135)",
+   "jenis": "T",
+   "dosen": "andriyan.dwi.putra",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "04.04.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI120",
+   "kelas": "22S1SI05-SistemO(SI120)",
+   "jenis": "P",
+   "dosen": "niken.larasati",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "L 7.6.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI130",
+   "kelas": "22S1SI03-Success(SI130)",
+   "jenis": "T",
+   "dosen": "wiji.nurastuti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "04.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI137",
+   "kelas": "21S1SI-TugasPr2(SI137)",
+   "jenis": "T",
+   "dosen": "kardilah.rohmat.hidayat",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "07.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI166",
+   "kelas": "21S1SI-3DEnvir1(SI166)",
+   "jenis": "T",
+   "dosen": "ahmad.zaid.rahman",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "05.04.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI120",
+   "kelas": "22S1SI06-SistemO(SI120)",
+   "jenis": "P",
+   "dosen": "niken.larasati",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI166",
+   "kelas": "21S1SI-3DEnvir2(SI166)",
+   "jenis": "T",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI133",
+   "kelas": "23BCIS01-LogikaD(SI133)",
+   "jenis": "T",
+   "dosen": "bety.wulan.sari",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "VR.01.03",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI136",
+   "kelas": "21S1SI-TugasPr3(SI136)",
+   "jenis": "T",
+   "dosen": "moch.farid.fauzi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22S1SI04-BahasaP(SI085)",
+   "jenis": "T",
+   "dosen": "arif.nur.rohman",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22S1SI06-BahasaP(SI085)",
+   "jenis": "T",
+   "dosen": "stevi.ema.wijayanti",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "04.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI135",
+   "kelas": "21S1SI04-Keamana(SI135)",
+   "jenis": "T",
+   "dosen": "andriyan.dwi.putra",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "04.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI002",
+   "kelas": "23S1SI06-Pendidi(SI002)",
+   "jenis": "T",
+   "dosen": "nur.hamid.sutanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.04.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI135",
+   "kelas": "21S1SI05-Keamana(SI135)",
+   "jenis": "T",
+   "dosen": "andriyan.dwi.putra",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.04.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI118",
+   "kelas": "22S1SI04-Pemrogr(SI118)",
+   "jenis": "P",
+   "dosen": "aditya.rizki.yudiantika",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "04.03.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22BCIS01-BahasaP(SI085)",
+   "jenis": "T",
+   "dosen": "stevi.ema.wijayanti",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "05.04.06",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI042",
+   "kelas": "22S1SI06-Manajem(SI042)",
+   "jenis": "T",
+   "dosen": "wiji.nurastuti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "VR.01.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI042",
+   "kelas": "22S1SI01-Manajem(SI042)",
+   "jenis": "T",
+   "dosen": "dodi.setiawan.r",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "04.03.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI01-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "supriatin",
+   "pengganti": "hanif.al.fatta",
+   "hari": "Selasa",
+   "jam": "15:30",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI167",
+   "kelas": "22S1SI04-SistemM(SI167)",
+   "jenis": "P",
+   "dosen": "wiwi.widayani",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "05.02.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI118",
+   "kelas": "22S1SI02-Pemrogr(SI118)",
+   "jenis": "T",
+   "dosen": "irma.rofni.wulandari",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "07.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI137",
+   "kelas": "21S1SI-TugasPr1(SI137)",
+   "jenis": "T",
+   "dosen": "ika.asti.astuti",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "VR.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI136",
+   "kelas": "21S1SI-TugasPr1(SI136)",
+   "jenis": "T",
+   "dosen": "anggit.dwi.hartanto",
+   "pengganti": "eli.pujastuti",
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "VR.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI133",
+   "kelas": "23S1SI06-LogikaD(SI133)",
+   "jenis": "T",
+   "dosen": "ninik.tri.hartanti",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "06.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI134",
+   "kelas": "23BCIS01-Technop(SI134)",
+   "jenis": "T",
+   "dosen": "dodi.setiawan.r",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "VR.02.04",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22BCIS01-BahasaP(SI085)",
+   "jenis": "P",
+   "dosen": "stevi.ema.wijayanti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "05.04.06",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI134",
+   "kelas": "23S1SI02-Technop(SI134)",
+   "jenis": "T",
+   "dosen": "dodi.setiawan.r",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI136",
+   "kelas": "21S1SI-TugasPr1(SI136)",
+   "jenis": "T",
+   "dosen": "anggit.dwi.hartanto",
+   "pengganti": "eli.pujastuti",
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "07.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22S1SI06-BahasaP(SI085)",
+   "jenis": "P",
+   "dosen": "stevi.ema.wijayanti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "05.04.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI137",
+   "kelas": "21S1SI-TugasPr1(SI137)",
+   "jenis": "T",
+   "dosen": "ika.asti.astuti",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "06.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI113",
+   "kelas": "23S1SI05-Fotogra(SI113)",
+   "jenis": "T",
+   "dosen": "rizqi.sukma.kharisma",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "05.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI152",
+   "kelas": "21S1SI01-Manajem(SI152)",
+   "jenis": "T",
+   "dosen": "sharazita.dyah.anggita",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "06.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI118",
+   "kelas": "22S1SI04-Pemrogr(SI118)",
+   "jenis": "T",
+   "dosen": "aditya.rizki.yudiantika",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI02-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "atik.nurmasani",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "S 4.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI04-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "deni.kurnianto.nugroho",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "04.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI137",
+   "kelas": "21S1SI-TugasPr2(SI137)",
+   "jenis": "T",
+   "dosen": "kardilah.rohmat.hidayat",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "06.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI028",
+   "kelas": "22S1SI07-Multime(SI028)",
+   "jenis": "P",
+   "dosen": "mei.p.kurniawan",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI01-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "supriatin",
+   "pengganti": "hanif.al.fatta",
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI088",
+   "kelas": "23S1SI02-BahasaI(SI088)",
+   "jenis": "T",
+   "dosen": "petra.surya.mega.wijaya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VR.01.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI133",
+   "kelas": "23BCIS01-LogikaD(SI133)",
+   "jenis": "T",
+   "dosen": "bety.wulan.sari",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "05.03.03",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI155",
+   "kelas": "21S1SI-SistemR4(SI155)",
+   "jenis": "T",
+   "dosen": "ika.nur.fajri",
+   "pengganti": "hanafi",
+   "hari": "Jumat",
+   "jam": "10:40",
+   "ruang": "L 2.4.4",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI085",
+   "kelas": "22S1SI04-BahasaP(SI085)",
+   "jenis": "P",
+   "dosen": "arif.nur.rohman",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "07.01.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI061",
+   "kelas": "23S1SI06-Pengant(SI061)",
+   "jenis": "P",
+   "dosen": "fiyas.mahananing.puri",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI061",
+   "kelas": "23S1SI06-Pengant(SI061)",
+   "jenis": "T",
+   "dosen": "fiyas.mahananing.puri",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "VR.02.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI061",
+   "kelas": "23S1SI05-Pengant(SI061)",
+   "jenis": "T",
+   "dosen": "hendra.kurniawan",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "10:40",
+   "ruang": "L 2.3.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI136",
+   "kelas": "21S1SI-TugasPr3(SI136)",
+   "jenis": "T",
+   "dosen": "moch.farid.fauzi",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "07.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI166",
+   "kelas": "21S1SI-3DEnvir2(SI166)",
+   "jenis": "P",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "06.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI042",
+   "kelas": "22S1SI07-Manajem(SI042)",
+   "jenis": "T",
+   "dosen": "wiji.nurastuti",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 7.6.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI065",
+   "kelas": "23BCIS01-Matemat(SI065)",
+   "jenis": "T",
+   "dosen": "dina.maulina",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "05.04.01",
+   "catatan": "Program: Bachelor Information System"
+  },
+  {
+   "matakuliah": "SI028",
+   "kelas": "22S1SI04-Multime(SI028)",
+   "jenis": "P",
+   "dosen": "irwan.setiawanto",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "04.03.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI061",
+   "kelas": "23S1SI05-Pengant(SI061)",
+   "jenis": "P",
+   "dosen": "hendra.kurniawan",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "05.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI02-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "atik.nurmasani",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "07.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI133",
+   "kelas": "23S1SI06-LogikaD(SI133)",
+   "jenis": "T",
+   "dosen": "ninik.tri.hartanti",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI118",
+   "kelas": "22S1SI02-Pemrogr(SI118)",
+   "jenis": "P",
+   "dosen": "irma.rofni.wulandari",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "04.03.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI003",
+   "kelas": "23S1SI01-Pendidi(SI003)",
+   "jenis": "T",
+   "dosen": "kalis.purwanto",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "L 7.3.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI132",
+   "kelas": "22S1SI04-Manajem(SI132)",
+   "jenis": "T",
+   "dosen": "sutarni",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "VR.01.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI152",
+   "kelas": "21S1SI04-Manajem(SI152)",
+   "jenis": "T",
+   "dosen": "atik.nurmasani",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "05.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI155",
+   "kelas": "21S1SI-SistemR4(SI155)",
+   "jenis": "T",
+   "dosen": "ika.nur.fajri",
+   "pengganti": "hanafi",
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VR.01.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI166",
+   "kelas": "21S1SI-3DEnvir1(SI166)",
+   "jenis": "P",
+   "dosen": "ahmad.zaid.rahman",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "07.02.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI132",
+   "kelas": "22S1SI05-Manajem(SI132)",
+   "jenis": "T",
+   "dosen": "sutarni",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "05.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "SI040",
+   "kelas": "21S1SI04-Rekayas(SI040)",
+   "jenis": "T",
+   "dosen": "deni.kurnianto.nugroho",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "VL.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI110",
+   "kelas": "21BCIT01-Rekayas(TI110)",
+   "jenis": "T",
+   "dosen": "vikky.aprelia.windarni",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "06.02.04",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI111",
+   "kelas": "21BCIT01-ArAndVr(TI111)",
+   "jenis": "P",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "L 7.3.2",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI112",
+   "kelas": "21S1TI01-AudioLa(TI112)",
+   "jenis": "P",
+   "dosen": "nadea.cipta.laksmita",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "10:40",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI095",
+   "kelas": "20S1TI-KelasAc1(TI095)",
+   "jenis": "P",
+   "dosen": "hernandes.saranela",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "VR.05.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI109",
+   "kelas": "21S1TI03-Interak(TI109)",
+   "jenis": "T",
+   "dosen": "vikky.aprelia.windarni",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "08:50",
+   "ruang": "05.02.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI056",
+   "kelas": "23S1TI03-Pengena(TI056)",
+   "jenis": "T",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "VR.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI019",
+   "kelas": "22S1TI04-Sinemat(TI019)",
+   "jenis": "T",
+   "dosen": "dhimas.adi.satria",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "04.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI056",
+   "kelas": "23BCIT01-Pengena(TI056)",
+   "jenis": "T",
+   "dosen": "muzakki.ahmad",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "06.02.01",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI111",
+   "kelas": "21S1TI03-ArAndVr(TI111)",
+   "jenis": "P",
+   "dosen": "caraka.aji.pranata",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "05.04.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI017",
+   "kelas": "23S1TI02-Animasi(TI017)",
+   "jenis": "P",
+   "dosen": "rafi.kurnia.rachbini",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "VR.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI043",
+   "kelas": "21S1TI04-Metodol(TI043)",
+   "jenis": "T",
+   "dosen": "afifah.nur.aini",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "L 7.6.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI112",
+   "kelas": "21S1TI02-AudioLa(TI112)",
+   "jenis": "P",
+   "dosen": "nadea.cipta.laksmita",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23BCIT01-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "05.04.04",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI101",
+   "kelas": "21BCIT-Pemrogr1(TI101)",
+   "jenis": "P",
+   "dosen": "m.fairul.filza",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "04.02.05",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI112",
+   "kelas": "21S1TI03-AudioLa(TI112)",
+   "jenis": "P",
+   "dosen": "nadea.cipta.laksmita",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "05.02.04",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI024",
+   "kelas": "22S1TI01-BahasaI(TI024)",
+   "jenis": "T",
+   "dosen": "weka.kusumastiti",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "S 4.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI011",
+   "kelas": "23S1TI03-Ekonomi(TI011)",
+   "jenis": "T",
+   "dosen": "rokhmatulloh.b.firmansyah",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "06.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23BCIT01-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 7.4.2",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI022",
+   "kelas": "22BCIT01-Multime(TI022)",
+   "jenis": "P",
+   "dosen": "rifai.ahmad.musthofa",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.04.03",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI060",
+   "kelas": "22S1TI01-Animasi(TI060)",
+   "jenis": "P",
+   "dosen": "rafi.kurnia.rachbini",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI024",
+   "kelas": "22BCIT01-BahasaI(TI024)",
+   "jenis": "T",
+   "dosen": "weka.kusumastiti",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "L 7.3.2",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI042",
+   "kelas": "21BCIT01-EBusine(TI042)",
+   "jenis": "T",
+   "dosen": "muhammad.misbahul.munir",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "07:00",
+   "ruang": "06.02.05",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI063",
+   "kelas": "21S1TI02-Manajem(TI063)",
+   "jenis": "T",
+   "dosen": "i.gede.eka.susanto",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "VR.05.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI082",
+   "kelas": "23S1TI03-Algorit(TI082)",
+   "jenis": "T",
+   "dosen": "yoga.sahria",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "13:20",
+   "ruang": "VL.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI103",
+   "kelas": "22S1TI03-UiUx(TI103)",
+   "jenis": "P",
+   "dosen": "haryoko",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.04.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI082",
+   "kelas": "23S1TI01-Algorit(TI082)",
+   "jenis": "T",
+   "dosen": "yoga.sahria",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "L 2.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI103",
+   "kelas": "22S1TI05-UiUx(TI103)",
+   "jenis": "P",
+   "dosen": "haryoko",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "05.03.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI082",
+   "kelas": "23BCIT01-Algorit(TI082)",
+   "jenis": "T",
+   "dosen": "theopilus.bayu.sasongko",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "04.04.04",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI082",
+   "kelas": "23S1TI02-Algorit(TI082)",
+   "jenis": "T",
+   "dosen": "yoga.sahria",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "13:20",
+   "ruang": "05.02.08",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI111",
+   "kelas": "21BCIT01-ArAndVr(TI111)",
+   "jenis": "P",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "L 2.4.5",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI01-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI042",
+   "kelas": "21S1TI04-EBusine(TI042)",
+   "jenis": "T",
+   "dosen": "muhammad.misbahul.munir",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "S 4.4.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI109",
+   "kelas": "21S1TI01-Interak(TI109)",
+   "jenis": "T",
+   "dosen": "rizky",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "VR.01.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI01-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "07:00",
+   "ruang": "VR.01.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI111",
+   "kelas": "21S1TI03-ArAndVr(TI111)",
+   "jenis": "P",
+   "dosen": "caraka.aji.pranata",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "L 6.2.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI002",
+   "kelas": "23BCIT01-BahasaI(TI002)",
+   "jenis": "T",
+   "dosen": "dyah.ayu.kusumawardani",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "08:50",
+   "ruang": "04.04.01",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI037",
+   "kelas": "22S1TI03-Pengena(TI037)",
+   "jenis": "P",
+   "dosen": "m.fairul.filza",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "08:50",
+   "ruang": "06.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI011",
+   "kelas": "23S1TI01-Ekonomi(TI011)",
+   "jenis": "T",
+   "dosen": "rokhmatulloh.b.firmansyah",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "VR.02.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI02-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "10:40",
+   "ruang": "04.03.01",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI056",
+   "kelas": "23BCIT01-Pengena(TI056)",
+   "jenis": "P",
+   "dosen": "muzakki.ahmad",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "05.02.04",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI104",
+   "kelas": "22S1TI03-Animasi(TI104)",
+   "jenis": "P",
+   "dosen": "bhanu.sri.nugraha",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "13:20",
+   "ruang": "05.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI011",
+   "kelas": "23BCIT01-Ekonomi(TI011)",
+   "jenis": "T",
+   "dosen": "rokhmatulloh.b.firmansyah",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "07:00",
+   "ruang": "L 7.3.2",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI02-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "13:20",
+   "ruang": "VR.01.07",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI022",
+   "kelas": "22S1TI02-Multime(TI022)",
+   "jenis": "P",
+   "dosen": "bernadhed",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "08:50",
+   "ruang": "L 7.6.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI101",
+   "kelas": "21BCIT-Pemrogr1(TI101)",
+   "jenis": "P",
+   "dosen": "m.fairul.filza",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "15:30",
+   "ruang": "05.03.06",
+   "catatan": "Program: Bachelor Information Technology"
+  },
+  {
+   "matakuliah": "TI056",
+   "kelas": "23S1TI03-Pengena(TI056)",
+   "jenis": "P",
+   "dosen": "buyut.khoirul.umri",
+   "pengganti": null,
+   "hari": "Senin",
+   "jam": "07:00",
+   "ruang": "L 2.4.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI060",
+   "kelas": "22S1TI03-Animasi(TI060)",
+   "jenis": "P",
+   "dosen": "rafi.kurnia.rachbini",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "15:30",
+   "ruang": "L 7.5.1",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI104",
+   "kelas": "22S1TI04-Animasi(TI104)",
+   "jenis": "P",
+   "dosen": "bhanu.sri.nugraha",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "04.02.05",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI041",
+   "kelas": "21S1TI02-BahasaI(TI041)",
+   "jenis": "T",
+   "dosen": "afifah.nur.aini",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "15:30",
+   "ruang": "L 7.5.2",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI024",
+   "kelas": "22S1TI05-BahasaI(TI024)",
+   "jenis": "T",
+   "dosen": "rizki.mintari",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "04.03.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI020",
+   "kelas": "22S1TI02-Manajem(TI020)",
+   "jenis": "P",
+   "dosen": "caraka.aji.pranata",
+   "pengganti": null,
+   "hari": "Selasa",
+   "jam": "10:40",
+   "ruang": "05.02.06",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI03-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "VR.02.03",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI037",
+   "kelas": "22S1TI01-Pengena(TI037)",
+   "jenis": "P",
+   "dosen": "dwi.miyanto",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "15:30",
+   "ruang": "L 2.3.3",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI011",
+   "kelas": "23S1TI02-Ekonomi(TI011)",
+   "jenis": "T",
+   "dosen": "rokhmatulloh.b.firmansyah",
+   "pengganti": null,
+   "hari": "Jumat",
+   "jam": "08:50",
+   "ruang": "VR.05.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI063",
+   "kelas": "21S1TI03-Manajem(TI063)",
+   "jenis": "T",
+   "dosen": "i.gede.eka.susanto",
+   "pengganti": null,
+   "hari": "Kamis",
+   "jam": "13:20",
+   "ruang": "07.02.02",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TI009",
+   "kelas": "23S1TI03-Menggam(TI009)",
+   "jenis": "P",
+   "dosen": "ermambang.bendung.wijaya",
+   "pengganti": null,
+   "hari": "Rabu",
+   "jam": "07:00",
+   "ruang": "L 2.4.5",
+   "catatan": ""
+  },
+  {
+   "matakuliah": "TK017",
+   "kelas": "TK-5A",
+   "jenis": "P",
+   "dosen": "dosen",
+   "pengganti": "banu.santoso",
+   "hari": "Sabtu",
+   "jam": "08:50",
+   "ruang": "05.02.01",
+   "catatan": "Contoh untuk akun Dosen Contoh"
+  },
+  {
+   "matakuliah": "TK021",
+   "kelas": "TK-5A",
+   "jenis": "T",
+   "dosen": "dosen",
+   "pengganti": null,
+   "hari": "Sabtu",
+   "jam": "10:40",
+   "ruang": "05.03.02",
+   "catatan": "Contoh untuk akun Dosen Contoh"
+  }
+ ]
+}

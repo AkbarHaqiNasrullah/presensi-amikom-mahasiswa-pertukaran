@@ -1,0 +1,31 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Rekap Absensi{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>Rekap Absensi Perkuliahan</h2>
+  <p>{% if user.role == 'admin' %}Seluruh rekap absensi.{% else %}Rekap untuk jadwal yang Anda ampu.{% endif %}</p></div>
+  <a class="btn emas" id="r-csv" href="/rekap/export.csv">{{ ikon('download') }} Unduh CSV</a></div>
+<div class="card" style="margin-bottom:1rem"><div class="filter">
+  <div class="field" style="flex:1;min-width:240px"><label for="r-jadwal">Jadwal</label>
+    <select class="in" id="r-jadwal"><option value="">Semua jadwal</option>
+      {% for j in jadwal %}<option value="{{ j.id }}">{{ j.mk_nama }} ({{ j.jenis }}) — {{ j.kelas }} ({{ j.hari }} {{ j.jam_mulai }})</option>{% endfor %}</select></div>
+  <div class="field"><label for="r-dari">Dari tanggal</label><input class="in" type="date" id="r-dari"></div>
+  <div class="field"><label for="r-sampai">Sampai tanggal</label><input class="in" type="date" id="r-sampai"></div>
+  <button class="btn garis" id="r-reset" type="button">Atur ulang</button></div></div>
+<div class="grid g4 anim" style="margin-bottom:1rem">
+  <div class="card stat"><div class="lg">{{ ikon('calendar') }}</div><div><b id="s-jadwal">0</b><span>Jadwal</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('check') }}</div><div><b id="s-hadir">0</b><span>Hadir</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('clock') }}</div><div><b id="s-telat">0</b><span>Terlambat</span></div></div>
+  <div class="card stat"><div class="lg">{{ ikon('clipboard') }}</div><div><b id="s-total">0</b><span>Total presensi</span></div></div>
+</div>
+<div class="card">
+  <div class="tabs" role="tablist"><button class="aktif" data-tab="ringkasan">Ringkasan per jadwal</button><button data-tab="mahasiswa" id="tab-mhs" hidden>Per mahasiswa</button><button data-tab="detail">Rincian presensi</button></div>
+  <div data-panel="ringkasan"><table class="tbl" id="t-ringkasan" data-tabel data-cari="Cari jadwal..." data-baris="10" data-kosong="Belum ada data presensi.">
+    <thead><tr><th data-urut>Mata Kuliah</th><th data-urut>Kelas</th><th data-urut>Hari</th><th data-urut>Dosen</th><th data-urut="angka">Mhs</th><th data-urut="angka">Pertemuan</th><th data-urut="angka">Hadir</th><th data-urut="angka">Telat</th><th data-urut="angka">Kehadiran</th></tr></thead><tbody></tbody></table></div>
+  <div data-panel="mahasiswa" hidden><table class="tbl" id="t-mahasiswa" data-tabel data-cari="Cari mahasiswa..." data-baris="10" data-kosong="Pilih satu jadwal untuk melihat rekap per mahasiswa.">
+    <thead><tr><th data-urut>NIM</th><th data-urut>Nama</th><th data-urut="angka">Hadir</th><th data-urut="angka">Telat</th><th data-urut="angka">Tidak hadir</th><th data-urut="angka">Kehadiran</th></tr></thead><tbody></tbody></table></div>
+  <div data-panel="detail" hidden><table class="tbl" id="t-detail" data-tabel data-cari="Cari nama / NIM / mata kuliah..." data-baris="10" data-kosong="Belum ada data presensi.">
+    <thead><tr><th data-urut>Tanggal</th><th data-urut>Waktu</th><th data-urut>NIM</th><th data-urut>Nama</th><th data-urut>Mata Kuliah</th><th data-urut>Kelas</th><th data-urut>Status</th></tr></thead><tbody></tbody></table></div>
+</div>
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='js/rekap.js') }}"></script>{% endblock %}

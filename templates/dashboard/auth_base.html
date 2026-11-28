@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token() }}">
+<title>{% block judul %}{% endblock %} | {{ NAMA_APP }}</title>
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head><body>
+{% from "shared/ikon.html" import ikon %}
+<div class="auth">
+  <section class="auth-visual" aria-label="Gedung Universitas Amikom Yogyakarta">
+    <img class="lg" src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo Amikom">
+    <h2>Presensi Mahasiswa Pertukaran<br>Universitas Amikom Yogyakarta</h2>
+    <p>Kelola jadwal kuliah, kelas, dan rekap kehadiran mahasiswa pertukaran dalam satu tempat.</p>
+    <ul>
+      <li>{{ ikon('check') }} Jadwal kuliah &amp; ruang yang mudah diubah</li>
+      <li>{{ ikon('check') }} Hak akses terpisah untuk Admin dan Dosen</li>
+      <li>{{ ikon('check') }} Rekap absensi real-time</li>
+    </ul>
+  </section>
+  <section class="auth-panel"><div class="auth-card">{% block kartu %}{% endblock %}</div></section>
+</div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% block skrip %}{% endblock %}
+</body></html>

@@ -1,0 +1,12 @@
+{% extends "dashboard/base.html" %}
+{% from "shared/ikon.html" import ikon %}
+{% block judul %}Permintaan Sandi{% endblock %}
+{% block isi %}
+<div class="hal-h"><div><h2>Pengajuan Penggantian Kata Sandi</h2><p>Setujui atau tolak pengajuan dari dosen.</p></div></div>
+<div class="card"><table class="tbl" data-tabel data-cari="Cari pengajuan..." data-baris="10" data-kosong="Belum ada pengajuan.">
+  <thead><tr><th data-urut>Waktu</th><th data-urut>NIDN</th><th data-urut>Nama</th><th>Catatan</th><th data-urut>Status</th><th></th></tr></thead>
+  <tbody>{% for r in rows %}<tr data-id="{{ r.id }}"><td>{{ r.dibuat }}</td><td>{{ r.nidn }}</td><td>{{ r.nama }}</td><td>{{ r.alasan or '—' }}</td>
+    <td><span class="badge {{ {'menunggu':'warn','disetujui':'ok','ditolak':'bad'}[r.status] }}">{{ r.status|capitalize }}</span></td>
+    <td class="aksi">{% if r.status == 'menunggu' %}<button class="btn pri sm" data-p="setujui">{{ ikon('check') }} Setujui</button><button class="btn bahaya sm" data-p="tolak">Tolak</button>{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% endblock %}
+{% block skrip %}<script src="{{ url_for('static', filename='js/admin_sandi.js') }}"></script>{% endblock %}

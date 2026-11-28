@@ -1,0 +1,3965 @@
+{
+ "_keterangan": "Daftar mata kuliah semester 1-8 Fakultas Ilmu Komputer dari buku kurikulum (BELUM dimuat ke aplikasi; lihat README).",
+ "matakuliah": [
+  {
+   "kode": "TK001",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK002",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK005",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK007",
+   "nama": "Instalasi Hardware",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK013",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK059",
+   "nama": "Keamanan Dasar & Kriptografi",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK079",
+   "nama": "Desain Grafis",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK080",
+   "nama": "Kewirausahaan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK003",
+   "nama": "Bahasa Inggris 1",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK004",
+   "nama": "Matematika Teknik",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK011",
+   "nama": "Pendidikan Agama / Etika Muslim",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK012",
+   "nama": "Pendidikan Agama / Etika Non-Muslim",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK015",
+   "nama": "Algoritma Komputer & Struktur Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK016",
+   "nama": "Jaringan Komputer 1",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK023",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK028",
+   "nama": "Success Skill",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK082",
+   "nama": "Dasar-dasar IoT",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK014",
+   "nama": "Bahasa Inggris 2",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK017",
+   "nama": "Pemrograman Python",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK021",
+   "nama": "Pemrograman Web",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK022",
+   "nama": "Jaringan Komputer 2",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK018",
+   "nama": "Keamanan Manusia & Organisasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK034",
+   "nama": "Sistem Pertahanan Jaringan",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK061",
+   "nama": "OS Server & Sistem Admin",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK062",
+   "nama": "Elektronika dan Sistem Digital",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK064",
+   "nama": "Edge Computing",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK065",
+   "nama": "Teknologi Sensor",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK006",
+   "nama": "Ekonomi Kreatif",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK020",
+   "nama": "Pengolahan Basisdata",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK031",
+   "nama": "Jaringan Komputer 3",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK046",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK083",
+   "nama": "Bisnis Digital",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK019",
+   "nama": "Dasar-dasar Cybersecurity",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK027",
+   "nama": "Kejahatan Cyber & Hukum Pidana",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK068",
+   "nama": "Sistem Pertahanan Jaringan Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK057",
+   "nama": "Teknologi Deteksi Lokasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK063",
+   "nama": "IoT Platform",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK069",
+   "nama": "IoT untuk Rumah Cerdas dan Gedung",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK037",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK038",
+   "nama": "Bahasa Indonesia & Penulisan Ilmiah",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK067",
+   "nama": "Pemrograman Python Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK072",
+   "nama": "Komputasi Awan",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK033",
+   "nama": "Penilaian Kerentanan Sistem",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK049",
+   "nama": "Analisis Malware & Respon Kejadian",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK040",
+   "nama": "Ethical Hacking",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK058",
+   "nama": "IoT untuk Kota Cerdas",
+   "sks": 4,
+   "sks_teori": 3,
+   "sks_praktik": 1,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK073",
+   "nama": "Kecerdasan Buatan",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK035",
+   "nama": "Cybersecurity Standard & Audit",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK077",
+   "nama": "Big Data",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK039",
+   "nama": "Web Sistem & Keamanan",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK047",
+   "nama": "Forensik Digital & Investigasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK048",
+   "nama": "Mobile Security & Media Forensic",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK075",
+   "nama": "Machine Learning",
+   "sks": 4,
+   "sks_teori": 3,
+   "sks_praktik": 1,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK076",
+   "nama": "Pengembangan Perangkat Keras",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK041",
+   "nama": "Jaringan Komputer 4",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK043",
+   "nama": "Bahasa Inggris 3",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK044",
+   "nama": "Manajemen Stratejik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK050",
+   "nama": "Keamanan IoT",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK051",
+   "nama": "Statistik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK066",
+   "nama": "Pemrograman Seluler",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK032",
+   "nama": "Kriptografi Lanjut",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK056",
+   "nama": "Magang-16",
+   "sks": 16,
+   "sks_teori": 16,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK070",
+   "nama": "Pemrograman Web Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK071",
+   "nama": "Pengembangan Aplikasi Seluler Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK078",
+   "nama": "Magang-8",
+   "sks": 8,
+   "sks_teori": 8,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK053",
+   "nama": "Skripsi",
+   "sks": 6,
+   "sks_teori": 6,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "TK081",
+   "nama": "Pengantar Manajemen Sumber Daya Sistem (SO)",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "56202"
+  },
+  {
+   "kode": "SI001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI002",
+   "nama": "Pendidikan Agama",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI003",
+   "nama": "Pendidikan Agama (Non Muslim)",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI005",
+   "nama": "Bahasa Inggris I",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI061",
+   "nama": "Pengantar Teknologi Informasi",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI065",
+   "nama": "Matematika Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI068",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI088",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI113",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI133",
+   "nama": "Logika & Algoritma",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI134",
+   "nama": "Technopreneur",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI012",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI018",
+   "nama": "Pemrograman Terstruktur",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI066",
+   "nama": "Akuntansi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI071",
+   "nama": "Pengenalan Perancangan Web",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI084",
+   "nama": "Bahasa Pemrograman I",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI086",
+   "nama": "Sistem Informasi Manajemen",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI129",
+   "nama": "Desain Grafis",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI131",
+   "nama": "Sistem Manajemen Basis Data",
+   "sks": 4,
+   "sks_teori": 3,
+   "sks_praktik": 1,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI025",
+   "nama": "Struktur Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI028",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI042",
+   "nama": "Manajemen Strategik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI085",
+   "nama": "Bahasa Pemrograman II",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI120",
+   "nama": "Sistem Operasi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI118",
+   "nama": "Pemrograman Web Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI130",
+   "nama": "Success Skill",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI132",
+   "nama": "Manajemen Finansial",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI167",
+   "nama": "Sistem Manajemen Basis Data Lanjut",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI013",
+   "nama": "Bahasa Inggris II",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI079",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI032",
+   "nama": "Jaringan Komputer",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI069",
+   "nama": "Statistika",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI097",
+   "nama": "Character & Teamwork Building",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI150",
+   "nama": "Pemasaran Digital",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI151",
+   "nama": "Komunikasi dan Negosiasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI168",
+   "nama": "Analisis dan Perancangan Sistem Informasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI148",
+   "nama": "Digital Business",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI094",
+   "nama": "Creative Multimedia",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI040",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI135",
+   "nama": "Keamanan Perangkat Lunak",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI152",
+   "nama": "Manajemen Proyek Teknologi Informasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI153",
+   "nama": "Tugas Proyek Digital Business",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI137",
+   "nama": "Tugas Proyek Creative Multimedia",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI154",
+   "nama": "Pemrosesan dan Visualisasi Data",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI155",
+   "nama": "Sistem Rekomendasi",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI165",
+   "nama": "Virtual Experience",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI166",
+   "nama": "3D Environment",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI031",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI047",
+   "nama": "Interaksi Manusia dan Komputer",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI048",
+   "nama": "Testing dan Implementasi Sistem",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI170",
+   "nama": "Tugas Proyek UI/UX",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI140",
+   "nama": "Blockchain",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI161",
+   "nama": "Proyek Inovasi Digital Business",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI162",
+   "nama": "Proyek Inovasi Creative Multimedia",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI163",
+   "nama": "Machine Learning",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI169",
+   "nama": "Keamanan Siber",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI157",
+   "nama": "Augmented Reality",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI158",
+   "nama": "Virtual Reality",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI171",
+   "nama": "Tugas Proyek Produk Kreatif (Magang)",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "SI049",
+   "nama": "Skripsi",
+   "sks": 6,
+   "sks_teori": 6,
+   "sks_praktik": 0,
+   "semester": 8,
+   "sifat": "Wajib",
+   "prodi": "57201"
+  },
+  {
+   "kode": "TI003",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI004",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI013",
+   "nama": "Desain Grafis",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI006",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI002",
+   "nama": "Bahasa Inggris I",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI056",
+   "nama": "Pengenalan Teknologi Informasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI009",
+   "nama": "Menggambar Dasar",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI011",
+   "nama": "Ekonomi Kreatif",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI082",
+   "nama": "Algoritma Komputasi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI014",
+   "nama": "Pendidikan Agama",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI021",
+   "nama": "Pendidikan Agama NON MUSLIM",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI015",
+   "nama": "Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI022",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI017",
+   "nama": "Animasi Dasar",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI012",
+   "nama": "Bahasa Inggris II",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI098",
+   "nama": "Screenwriting",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI115",
+   "nama": "Storyboard & Animatic",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI016",
+   "nama": "Menggambar Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI005",
+   "nama": "Kewirausahaan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI062",
+   "nama": "Teknik pemrograman",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI057",
+   "nama": "Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI041",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI076",
+   "nama": "Videography & Editing",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI024",
+   "nama": "Bahasa Inggris III",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI019",
+   "nama": "Sinematografi & Penyutradaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI105",
+   "nama": "Concept Art & Digital Painting",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI020",
+   "nama": "Manajemen Basis Data",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI060",
+   "nama": "Animasi 2D",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI104",
+   "nama": "Animasi 3D",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI037",
+   "nama": "Pengenalan Teknologi Game",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI042",
+   "nama": "E-Business",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI032",
+   "nama": "Jaringan Komputer",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI073",
+   "nama": "Broadcasting",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI074",
+   "nama": "Pengantar Audio",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI103",
+   "nama": "UI/UX",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI055",
+   "nama": "Sistem Operasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI147",
+   "nama": "Interactive Media",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI129",
+   "nama": "Asset Visual Effect",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI130",
+   "nama": "Teknologi Visual Effect",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI079",
+   "nama": "Animasi 2D Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI132",
+   "nama": "Animasi Digital Cut Out",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI133",
+   "nama": "Teknik Produksi Animasi 2D",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI078",
+   "nama": "Animasi 3D Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI124",
+   "nama": "3D Modelling",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI131",
+   "nama": "Teknologi Animasi 3D",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI077",
+   "nama": "Game Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI134",
+   "nama": "Game Asset",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI135",
+   "nama": "Game Design",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI030",
+   "nama": "E-Commerce",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI109",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI087",
+   "nama": "Statistika",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI108",
+   "nama": "Interaksi Manusia dan Komputer",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI112",
+   "nama": "Audio Lanjut",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI111",
+   "nama": "AR & VR",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI113",
+   "nama": "Visual Effect & Compositing",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI137",
+   "nama": "Visual Effect CGI",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI138",
+   "nama": "Directing Visual Effect",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI093",
+   "nama": "2D Motion",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI139",
+   "nama": "Animasi 2D Effect",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI140",
+   "nama": "Directing Animasi 2D",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI141",
+   "nama": "3D Compositing",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI142",
+   "nama": "3D Simulator",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI143",
+   "nama": "Directing Animasi 3D",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI101",
+   "nama": "Pemrograman Game",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI144",
+   "nama": "Game Data",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI145",
+   "nama": "Game Directing",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI064",
+   "nama": "Gelar Karya",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI110",
+   "nama": "Creative Marketing",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI045",
+   "nama": "Manajemen Produksi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI146",
+   "nama": "Tugas Kompetensi Digital Creative",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI095",
+   "nama": "Kelas Akting",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI038",
+   "nama": "Bahasa Inggris IV",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI071",
+   "nama": "Bahasa Jepang",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI119",
+   "nama": "Magang",
+   "sks": 6,
+   "sks_teori": 6,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI136",
+   "nama": "Asistensi",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI126",
+   "nama": "StopMotion",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI127",
+   "nama": "Motion Desain",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI128",
+   "nama": "Broadcasting lanjut",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI083",
+   "nama": "Skripsi",
+   "sks": 6,
+   "sks_teori": 6,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "TI043",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "Wajib",
+   "prodi": "59201"
+  },
+  {
+   "kode": "ST001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST002",
+   "nama": "Pendidikan Agama",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST070",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST008",
+   "nama": "Bahasa Inggris I",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST137",
+   "nama": "Kalkulus",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST161",
+   "nama": "Entrepreneurship",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST081",
+   "nama": "Logika Informatika",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST068",
+   "nama": "Algoritma & Pemrograman",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST138",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST139",
+   "nama": "Pengantar Ilmu Komputer",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST013",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST016",
+   "nama": "Bahasa Inggris II",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST029",
+   "nama": "Komputer Grafis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST015",
+   "nama": "Struktur Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST021",
+   "nama": "Pemrograman",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST019",
+   "nama": "Sistem Operasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST160",
+   "nama": "Hardware/Software",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST014",
+   "nama": "Komunikasi Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST024",
+   "nama": "Bahasa Inggris 3",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST023",
+   "nama": "Matematika Diskrit",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST046",
+   "nama": "Interaksi Manusia Komputer",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST162",
+   "nama": "Sistem Basis Data",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST122",
+   "nama": "Pemrograman Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST095",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST151",
+   "nama": "Mikrokontroler",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST073",
+   "nama": "Jaringan Komputer I",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST094",
+   "nama": "Organisasi & Arsitektur Komputer",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST090",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST092",
+   "nama": "Aljabar Linear & Matriks",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST129",
+   "nama": "Riset Operasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST084",
+   "nama": "Pemrograman Web",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST045",
+   "nama": "Kecerdasan Buatan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST152",
+   "nama": "Big Data & Predictive Analytics",
+   "sks": 4,
+   "sks_teori": 3,
+   "sks_praktik": 1,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST091",
+   "nama": "Analisis Desain Sistem Informasi",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST116",
+   "nama": "Pemr. Basis Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST037",
+   "nama": "Jaringan Komputer II",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST114",
+   "nama": "Multimedia lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST150",
+   "nama": "Kepemimpinan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST120",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST044",
+   "nama": "Metode Numerik",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST108",
+   "nama": "E-Commerce",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST153",
+   "nama": "Big Data & Predictive Analytics Lanjut",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST154",
+   "nama": "Internet of Things",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST164",
+   "nama": "Kecerdasan Buatan Lanjut",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST163",
+   "nama": "Inovasi Pembayaran Digital",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST168",
+   "nama": "Big Data & Data Mining",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST170",
+   "nama": "Rek Perangkat Lunak",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST127",
+   "nama": "Jaringan Komputer III",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST174",
+   "nama": "Teknologi Jaringan Nirkabel",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST132",
+   "nama": "Infra. Web & Internet",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST101",
+   "nama": "Peranc. Film Kartun",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST171",
+   "nama": "Video & Broadcasting",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST173",
+   "nama": "Media Interaktif",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST082",
+   "nama": "Kecakapan Antar Personal",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST096",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST050",
+   "nama": "Manajemen Strategik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST155",
+   "nama": "Digital Business",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST087",
+   "nama": "Manaj. Sumber Daya IT",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST175",
+   "nama": "Komunikasi & Negosiasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST052",
+   "nama": "Tugas Praktek",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST178",
+   "nama": "Mixed Reality",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Pilihan",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST167",
+   "nama": "Proyek Data Mining",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST166",
+   "nama": "Proyek Game",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST165",
+   "nama": "Proyek Pemrograman",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST133",
+   "nama": "Keamanan Jaringan",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST143",
+   "nama": "Perancangan Jaringan",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST126",
+   "nama": "Film Kartun 3D",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST177",
+   "nama": "Tugas Video & Spec Efek",
+   "sks": 4,
+   "sks_teori": 0,
+   "sks_praktik": 4,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST176",
+   "nama": "Tugas Media Interaktif",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Konsentrasi",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST179",
+   "nama": "Digipreneurship",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "ST053",
+   "nama": "Skripsi",
+   "sks": 6,
+   "sks_teori": 6,
+   "sks_praktik": 0,
+   "semester": 7,
+   "sifat": "Wajib",
+   "prodi": "55201"
+  },
+  {
+   "kode": "DT001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT002",
+   "nama": "Pendidikan Agama",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT003",
+   "nama": "Pendidikan Agama (Non Muslim)",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT008",
+   "nama": "Bahasa Inggris I",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT057",
+   "nama": "Algoritma dan Pemrograman",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT019",
+   "nama": "Sistem Operasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT055",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT187",
+   "nama": "Organisasi dan Arsitektur Komputer",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT096",
+   "nama": "Ekonomi Kreatif",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT097",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT186",
+   "nama": "Matematika Diskrit",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT154",
+   "nama": "Kewirausahaan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT013",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT016",
+   "nama": "Bahasa Inggris II",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT064",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT188",
+   "nama": "Keamanan Data dan Informasi",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT189",
+   "nama": "Aljabar Linier",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT190",
+   "nama": "Statistika",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT212",
+   "nama": "Desain Grafis",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT191",
+   "nama": "Rekayasa Perangkat Lunak",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT090",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT098",
+   "nama": "Success Skill",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT192",
+   "nama": "Pengolahan Basis Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT015",
+   "nama": "Struktur Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT081",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT046",
+   "nama": "Kecerdasan Buatan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT193",
+   "nama": "Pemrograman Berorientasi Objek",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT194",
+   "nama": "Big Data Fundamental",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT032",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT213",
+   "nama": "Manajemen Proyek IT",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT083",
+   "nama": "Kepemimpinan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT195",
+   "nama": "Kerja Praktek - Magang",
+   "sks": 8,
+   "sks_teori": 8,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT042",
+   "nama": "Tugas Akhir",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "Wajib",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT196",
+   "nama": "Pemrograman Web",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT197",
+   "nama": "Jaringan Komputer I",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT198",
+   "nama": "Animasi Dasar",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT199",
+   "nama": "Back End Development",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT200",
+   "nama": "Human Computer Interaction",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT153",
+   "nama": "Jaringan Komputer II",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT201",
+   "nama": "Nirkabel & Manajemen Jaringan",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT202",
+   "nama": "Animasi Lanjut",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT172",
+   "nama": "Storyboard dan Animatic",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT171",
+   "nama": "Pengantar Film Animasi 2D",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT203",
+   "nama": "Motion Graphic",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT204",
+   "nama": "Compositing dan Editing",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT205",
+   "nama": "Teknik Anatomi Dasar",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT206",
+   "nama": "Development Operation",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT118",
+   "nama": "Pemasaran Digital",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT119",
+   "nama": "Keamanan Web",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT156",
+   "nama": "Bisnis Digital",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT161",
+   "nama": "OS Server & System Admin",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT163",
+   "nama": "Jaringan Komputer III",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT211",
+   "nama": "Keamanan Jaringan",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "Konsentrasi",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT132",
+   "nama": "Manajemen Strategik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT167",
+   "nama": "Komunikasi dan Negosiasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT130",
+   "nama": "Bahasa Inggris III",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT207",
+   "nama": "Big Data Predictive",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT208",
+   "nama": "Background",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT209",
+   "nama": "Animasi 3D",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DT210",
+   "nama": "Internet Of Thing",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "Pilihan",
+   "prodi": "55401"
+  },
+  {
+   "kode": "DM061",
+   "nama": "Sistem Informasi Manajemen",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM048",
+   "nama": "Pengantar Teknologi Informasi",
+   "sks": 2,
+   "sks_teori": 1,
+   "sks_praktik": 1,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM099",
+   "nama": "Perancangan Basis Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM033",
+   "nama": "Pemrograman Basis Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM060",
+   "nama": "Analisis dan Perancangan Sistem Informasi",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM127",
+   "nama": "Algoritma dan Struktur Data",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM157",
+   "nama": "Perancangan UI/UX",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM074",
+   "nama": "Paket Program Aplikasi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM086",
+   "nama": "IT Project Management",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM032",
+   "nama": "Jaringan Komputer",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM173",
+   "nama": "Kuliah Kerja Lapangan / Magang",
+   "sks": 4,
+   "sks_teori": 0,
+   "sks_praktik": 4,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM038",
+   "nama": "Tugas Akhir",
+   "sks": 4,
+   "sks_teori": 4,
+   "sks_praktik": 0,
+   "semester": 6,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM002",
+   "nama": "Pendidikan Agama / Etika Muslim",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM003",
+   "nama": "Pendidikan Agama Etika Non Muslim",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM001",
+   "nama": "Pendidikan Pancasila",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM063",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM135",
+   "nama": "Pendidikan Kewarganegaraan",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM005",
+   "nama": "Bahasa Inggris I",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM115",
+   "nama": "Digital Enterpreneurship",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM047",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM017",
+   "nama": "Komputer Grafis",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM113",
+   "nama": "Fotografi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 1,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM013",
+   "nama": "Bahasa Inggris II",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM012",
+   "nama": "Lingkungan Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM019",
+   "nama": "Statistik",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM117",
+   "nama": "Success Skill",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM148",
+   "nama": "Mobile programming I",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM147",
+   "nama": "Web Programming I",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM149",
+   "nama": "Animasi Dasar",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM128",
+   "nama": "Data Science Fundamental",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM107",
+   "nama": "Pemrograman Python",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM160",
+   "nama": "Pembuatan Aset Digital",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM161",
+   "nama": "Pengelolaan Konten Digital",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM022",
+   "nama": "Bahasa Inggris III",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM028",
+   "nama": "Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 2,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM151",
+   "nama": "Mobile programming II",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM152",
+   "nama": "Web Programming II",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM164",
+   "nama": "Interactive Multimedia",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM169",
+   "nama": "Penambangan Data",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM168",
+   "nama": "Visualisasi Data",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM125",
+   "nama": "Konsep Perancangan Visual",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM170",
+   "nama": "Pascaproduksi Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM133",
+   "nama": "Manajemen strategik",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM031",
+   "nama": "Metodologi Penelitian",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM158",
+   "nama": "E-Commerce berbasis Mobile",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM159",
+   "nama": "E-Commerce berbasis Web",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM171",
+   "nama": "Interactive Multimedia Lanjut",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM126",
+   "nama": "E-Business Design",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM172",
+   "nama": "Mobile Game Creative Design",
+   "sks": 4,
+   "sks_teori": 2,
+   "sks_praktik": 2,
+   "semester": 4,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM165",
+   "nama": "Proyek E-Commerce berbasis Mobile",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM166",
+   "nama": "Proyek E-Commerce berbasis Web",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM167",
+   "nama": "Proyek Interactive Multimedia",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM118",
+   "nama": "Matematika Bisnis",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM162",
+   "nama": "Sistem Operasi",
+   "sks": 2,
+   "sks_teori": 2,
+   "sks_praktik": 0,
+   "semester": 3,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM174",
+   "nama": "Proyek Teknologi Informasi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM175",
+   "nama": "Proyek Inovasi Kreatif",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM176",
+   "nama": "Komunikasi Organisasi",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  },
+  {
+   "kode": "DM177",
+   "nama": "Pengembangan Karakter",
+   "sks": 2,
+   "sks_teori": 0,
+   "sks_praktik": 2,
+   "semester": 5,
+   "sifat": "",
+   "prodi": "57401"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf_token() }}">
+<title>Presensi Mahasiswa Pertukaran | Universitas Amikom Yogyakarta</title>
+<link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head><body class="absen-bg">
+{% from "shared/ikon.html" import ikon %}
+<div class="absen-wrap">
+  <header class="absen-top">
+    <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo Amikom">
+    <div><b>Presensi Mahasiswa Pertukaran</b><small>Universitas Amikom Yogyakarta</small></div>
+    <a href="{{ url_dashboard }}" target="_blank" rel="noopener">Masuk Dashboard Dosen/Admin {{ ikon('external') }}</a>
+  </header>
+
+  <div class="absen-grid anim">
+    <section class="card" aria-labelledby="jdl">
+      <div class="jam-besar"><b data-jam>--:--:--</b><span data-tanggal></span></div>
+      <h2 id="jdl">Presensi Manual</h2>
+      <p class="mut sm">Masukkan NIM Anda. Nama dan waktu terisi otomatis.</p>
+
+      <form id="f-absen" novalidate autocomplete="off">
+        <div class="field"><label for="nim">NIM <span class="wajib">*</span></label>
+          <input class="in" id="nim" inputmode="numeric" placeholder="Contoh: 0029" required autofocus>
+          <span class="bantuan" id="prodi-info"></span></div>
+        <div class="field"><label for="nama">Nama</label><input class="in" id="nama" readonly placeholder="Terisi otomatis dari NIM" tabindex="-1"></div>
+        <div class="field"><label for="waktu">Waktu Presensi</label><input class="in" id="waktu" readonly tabindex="-1"></div>
+        <div class="field"><label for="jadwal">Mata Kuliah / Jadwal <span class="wajib">*</span></label>
+          <select class="in" id="jadwal" required>
+            <option value="">— Masukkan NIM dulu —</option>
+          </select>
+          <span class="bantuan" id="jadwal-info">Daftar berisi kelas yang Anda ikuti. ★ = jadwal hari ini ({{ hari }}). T = Teori, P = Praktikum.{% if not ketat %} Mode demo: jadwal hari lain juga boleh dipilih.{% endif %}</span></div>
+        <button class="btn emas blok" id="btn-absen" type="submit">{{ ikon('check') }} Absen Sekarang</button>
+      </form>
+
+      <div class="hasil" id="hasil" role="status">
+        <div class="centang">{{ ikon('check') }}</div>
+        <h3>Presensi berhasil!</h3>
+        <p><b id="h-nama"></b><br><span class="mut" id="h-waktu"></span></p>
+        <button class="btn garis ganti" id="btn-lagi" type="button">Presensi mahasiswa lain</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="jdl2">
+      <div class="card-h"><h2 id="jdl2">Sudah presensi hari ini</h2></div>
+      <table class="tbl" id="t-hadir" data-tabel data-cari="Cari nama / NIM..." data-baris="8" data-kosong="Belum ada yang presensi untuk jadwal ini. Pilih mata kuliah di sebelah kiri.">
+        <thead><tr><th data-urut>Waktu</th><th data-urut>NIM</th><th data-urut>Nama</th><th data-urut>Status</th></tr></thead><tbody></tbody></table>
+    </section>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+<script src="{{ url_for('static', filename='js/tabel.js') }}"></script>
+<script src="{{ url_for('static', filename='js/absen.js') }}"></script>
+</body></html>
